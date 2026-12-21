@@ -1,0 +1,1166 @@
+[
+  {
+    "incident_id": 1,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.70 s recovery near station 108 m. Yaw reached 96 degrees in a 10 to 12 m/s excursion. No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 2,
+    "car_id": "car-10",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.85 s recovery near station 257 m. Yaw reached 175 degrees in a 47 to 14 m/s excursion with 1 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 3,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.97 s recovery near station 99 m. Yaw reached 115 degrees in a 12 to 12 m/s excursion with 1 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 4,
+    "car_id": "car-08",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.02 s recovery near station 318 m. Yaw reached 158 degrees in a 51 to 19 m/s excursion with 2 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 5,
+    "car_id": "car-08",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "This shallow second excursion was part of the recovery from TL-4. The car held about 12 m/s and lost ground to all three nearby race-position rivals."
+  },
+  {
+    "incident_id": 6,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.03 s recovery near station 425 m. Yaw reached 177 degrees in a 23 to 9 m/s excursion with 3 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 7,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.15 s recovery near station 450 m. Yaw reached 180 degrees in a 28 to 12 m/s excursion with 1 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 8,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "The car was still recovering from TL-6 and crossed the track at a 30-degree angle before hitting the outside barrier. Car-11 fell behind after its own separate spin and wall contact, TL-7 and TL-9."
+  },
+  {
+    "incident_id": 9,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.50 s recovery near station 494 m. Yaw reached 90 degrees in a 16 to 9 m/s excursion with 5 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 10,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "车辆持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。"
+  },
+  {
+    "incident_id": 11,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "车辆持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。"
+  },
+  {
+    "incident_id": 12,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 13,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 1.75 s recovery near station 966 m. Yaw reached 180 degrees in a 16 to 7 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 14,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 14.25 s recovery near station 992 m. Yaw reached 92 degrees in a 12 to 7 m/s excursion with 2 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 15,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.58 s recovery near station 2601 m. Yaw reached 180 degrees in a 32 to 12 m/s excursion with 5 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 16,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.13 s recovery near station 2656 m. Yaw reached 118 degrees in a 17 to 12 m/s excursion with 10 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 17,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 18,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 19,
+    "car_id": "car-10",
+    "finding": "forced_off_no_advantage",
+    "reason": "C-9 turned a stable car through 95 degrees before it crossed the boundary. It lost the place and continued losing time."
+  },
+  {
+    "incident_id": 20,
+    "car_id": "car-10",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.50 s recovery near station 3140 m. Yaw reached 88 degrees in a 12 to 10 m/s excursion with 3 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 21,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 1.93 s recovery near station 1982 m. Yaw reached 178 degrees in a 34 to 11 m/s excursion with 6 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 22,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 23,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.65 s recovery near station 2141 m. Yaw reached 86 degrees in a 16 to 12 m/s excursion with 7 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 24,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.18 s recovery near station 2256 m. Yaw reached 142 degrees in a 19 to 13 m/s excursion with 8 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 25,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.23 s recovery near station 2327 m. Yaw reached 94 degrees in a 12 to 9 m/s excursion with 3 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 26,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 6.90 s recovery near station 2504 m. Yaw reached 156 degrees in a 12 to 12 m/s excursion with 10 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 27,
+    "car_id": "car-08",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "车辆持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。"
+  },
+  {
+    "incident_id": 28,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 1.83 s recovery near station 3142 m. Yaw reached 179 degrees in a 36 to 12 m/s excursion with 8 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 29,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.62 s recovery near station 3183 m. Yaw reached 113 degrees in a 18 to 12 m/s excursion with 10 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 30,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.78 s recovery near station 3762 m. Yaw reached 180 degrees in a 32 to 12 m/s excursion with 7 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 31,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.22 s recovery near station 3823 m. Yaw reached 86 degrees in a 17 to 12 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 32,
+    "car_id": "car-08",
+    "finding": "forced_off_no_advantage",
+    "reason": "C-13 turned the car through 120 degrees at the boundary. The pursuing car also spun. The lead was held despite the excursion, with no advantage from leaving the track."
+  },
+  {
+    "incident_id": 33,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.17 s recovery near station 3085 m. Yaw reached 180 degrees in a 29 to 12 m/s excursion with 2 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 34,
+    "car_id": "car-08",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.50 s recovery near station 3154 m. Yaw reached 90 degrees in a 12 to 12 m/s excursion with 2 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 35,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.17 s recovery near station 3133 m. Yaw reached 142 degrees in a 18 to 12 m/s excursion. No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 36,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.97 s recovery near station 3928 m. Yaw reached 88 degrees in a 12 to 12 m/s excursion with 4 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 37,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.87 s recovery near station 3188 m. Yaw reached 176 degrees in a 12 to 10 m/s excursion with 1 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 38,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.57 s recovery near station 4017 m. Yaw reached 100 degrees in a 12 to 14 m/s excursion with 3 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 39,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 7.10 s recovery near station 3264 m. Yaw reached 108 degrees in a 12 to 12 m/s excursion with 1 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 40,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.62 s recovery near station 5053 m. Yaw reached 180 degrees in a 42 to 12 m/s excursion with 11 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 41,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.18 s recovery near station 5114 m. Yaw reached 130 degrees in a 18 to 13 m/s excursion. No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 42,
+    "car_id": "car-08",
+    "finding": "forced_off_no_advantage",
+    "reason": "C-14 preceded a continuous spin to 168 degrees. The car lost over 200 m of its gap to the same-lap pursuer during the excursion and recovery."
+  },
+  {
+    "incident_id": 43,
+    "car_id": "car-08",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.67 s recovery near station 5288 m. Yaw reached 129 degrees in a 17 to 12 m/s excursion with 1 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 44,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.15 s recovery near station 5540 m. Yaw reached 127 degrees in a 17 to 12 m/s excursion with 5 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 45,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.88 s recovery near station 5606 m. Yaw reached 92 degrees in a 17 to 14 m/s excursion with 1 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 46,
+    "car_id": "car-08",
+    "finding": "forced_off_no_advantage",
+    "reason": "Yaw rose steadily after C-15. The car took over four seconds to recover and lost its place to car-05."
+  },
+  {
+    "incident_id": 47,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.78 s recovery near station 5719 m. Yaw reached 180 degrees in a 12 to 11 m/s excursion with 9 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 48,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.48 s recovery near station 5788 m. Yaw reached 170 degrees in a 14 to 12 m/s excursion with 41 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 49,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.73 s recovery near station 5862 m. Yaw reached 167 degrees in a 18 to 6 m/s excursion with 1 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 50,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "单车大角度打转并显著减速，出界期间几乎没有向前推进，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 51,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.33 s recovery near station 459 m. Yaw reached 180 degrees in a 38 to 12 m/s excursion with 3 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 52,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 9.28 s recovery near station 556 m. Yaw reached 129 degrees in a 13 to 14 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 53,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 54,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.78 s recovery near station 3168 m. Yaw reached 175 degrees in a 19 to 10 m/s excursion with 2 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 55,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 56,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.85 s recovery near station 3256 m. Yaw reached 106 degrees in a 12 to 12 m/s excursion. No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 57,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.93 s recovery near station 994 m. Yaw reached 105 degrees in a 16 to 8 m/s excursion with 1 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 58,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.93 s recovery near station 1036 m. Yaw reached 83 degrees in a 14 to 11 m/s excursion with 4 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 59,
+    "car_id": "car-05",
+    "finding": "forced_off_no_advantage",
+    "reason": "Yaw rose from 3 to 137 degrees after C-21 and before leaving the surface. The core sector cost another 1.20 s and car-08 pulled away."
+  },
+  {
+    "incident_id": 60,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.58 s recovery near station 3767 m. Yaw reached 97 degrees in a 18 to 12 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 61,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.10 s recovery near station 1259 m. Yaw reached 138 degrees in a 23 to 10 m/s excursion with 1 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 62,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 6.25 s recovery near station 3857 m. Yaw reached 122 degrees in a 12 to 10 m/s excursion with 40 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 63,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 6.78 s recovery near station 1320 m. Yaw reached 150 degrees in a 14 to 12 m/s excursion. No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 64,
+    "car_id": "car-01",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "The car had turned 180 degrees two seconds earlier and ran wide at 12 m/s while recovering. The gap to car-02 fell from 105 to 22 m after entry, and car-07 was a lap down."
+  },
+  {
+    "incident_id": 65,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.57 s recovery near station 5822 m. Yaw reached 180 degrees in a 30 to 12 m/s excursion with 9 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 66,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.70 s recovery near station 5875 m. Yaw reached 112 degrees in a 15 to 12 m/s excursion with 10 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 67,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 1.97 s recovery near station 1981 m. Yaw reached 179 degrees in a 35 to 11 m/s excursion with 5 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 68,
+    "car_id": "car-03",
+    "finding": "forced_off_no_advantage",
+    "reason": "C-28 was followed by a continuous spin from less than 1 to 150 degrees at the boundary. The car hit the barrier and gained no place."
+  },
+  {
+    "incident_id": 69,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "车辆持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。"
+  },
+  {
+    "incident_id": 70,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.28 s recovery near station 2641 m. Yaw reached 180 degrees in a 45 to 12 m/s excursion with 7 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 71,
+    "car_id": "car-03",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.83 s recovery near station 631 m. Yaw reached 95 degrees in a 12 to 10 m/s excursion with 2 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 72,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.30 s recovery near station 2754 m. Yaw reached 92 degrees in a 16 to 10 m/s excursion with 11 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 73,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.25 s recovery near station 3408 m. Yaw reached 83 degrees in a 12 to 11 m/s excursion with 30 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 74,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.95 s recovery near station 3486 m. Yaw reached 152 degrees in a 20 to 12 m/s excursion with 9 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 75,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 6.25 s recovery near station 3569 m. Yaw reached 105 degrees in a 24 to 14 m/s excursion with 1 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 76,
+    "car_id": "car-10",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 77,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.28 s recovery near station 3137 m. Yaw reached 162 degrees in a 40 to 15 m/s excursion with 2 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 78,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.15 s recovery near station 3987 m. Yaw reached 180 degrees in a 40 to 12 m/s excursion with 8 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 79,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 6.70 s recovery near station 4075 m. Yaw reached 111 degrees in a 12 to 12 m/s excursion with 1 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 80,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 81,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Following C-33 the car was already spinning and hit the barrier. Its gap to car-05 grew while car-05 had its own 180-degree spin in TL-80, with no place gained by the excursion."
+  },
+  {
+    "incident_id": 82,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.95 s recovery near station 4173 m. Yaw reached 128 degrees in a 12 to 9 m/s excursion with 1 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 83,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.57 s recovery near station 5054 m. Yaw reached 180 degrees in a 42 to 12 m/s excursion with 9 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 84,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.28 s recovery near station 5113 m. Yaw reached 131 degrees in a 18 to 14 m/s excursion. No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 85,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.88 s recovery near station 5184 m. Yaw reached 170 degrees in a 22 to 12 m/s excursion with 1 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 86,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "The 0.3 m breach came during a 12 m/s recovery from the C-34 spin. The extended sector was 3.45 s slower than the clean comparison, with no traffic."
+  },
+  {
+    "incident_id": 87,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.87 s recovery near station 5426 m. Yaw reached 89 degrees in a 12 to 12 m/s excursion with 11 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 88,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 1.85 s recovery near station 5485 m. Yaw reached 179 degrees in a 16 to 7 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 89,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.23 s recovery near station 5530 m. Yaw reached 90 degrees in a 12 to 10 m/s excursion with 3 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 90,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.97 s recovery near station 5566 m. Yaw reached 176 degrees in a 13 to 9 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 91,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.37 s recovery near station 5610 m. Yaw reached 172 degrees in a 12 to 10 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 92,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.53 s recovery near station 5697 m. Yaw reached 131 degrees in a 12 to 12 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 93,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.05 s recovery near station 444 m. Yaw reached 180 degrees in a 41 to 12 m/s excursion with 9 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 94,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.15 s recovery near station 515 m. Yaw reached 104 degrees in a 18 to 11 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 95,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 6.27 s recovery near station 902 m. Yaw reached 108 degrees in a 28 to 12 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 96,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.90 s recovery near station 1063 m. Yaw reached 87 degrees in a 12 to 11 m/s excursion with 2 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 97,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 98,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.43 s recovery near station 1233 m. Yaw reached 179 degrees in a 19 to 6 m/s excursion with 2 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 99,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.15 s recovery near station 1331 m. Yaw reached 107 degrees in a 21 to 12 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 100,
+    "car_id": "car-10",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 101,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 1.85 s recovery near station 1981 m. Yaw reached 178 degrees in a 34 to 11 m/s excursion with 6 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 102,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 103,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 17.98 s recovery near station 2136 m. Yaw reached 119 degrees in a 17 to 12 m/s excursion with 17 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 104,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 105,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 9.42 s recovery near station 2370 m. Yaw reached 108 degrees in a 12 to 12 m/s excursion. No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 106,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.18 s recovery near station 2557 m. Yaw reached 84 degrees in a 12 to 12 m/s excursion with 4 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 107,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 6.20 s recovery near station 2635 m. Yaw reached 160 degrees in a 19 to 12 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 108,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.37 s recovery near station 2732 m. Yaw reached 157 degrees in a 12 to 9 m/s excursion with 1 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 109,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 1.92 s recovery near station 3145 m. Yaw reached 180 degrees in a 36 to 12 m/s excursion with 11 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 110,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.55 s recovery near station 3189 m. Yaw reached 115 degrees in a 18 to 12 m/s excursion with 9 recorded barrier contact(s). No pass or position saved through the runoff was identified. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 111,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.77 s recovery near station 3761 m. Yaw reached 180 degrees in a 32 to 12 m/s excursion with 10 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 112,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.27 s recovery near station 3821 m. Yaw reached 80 degrees in a 17 to 12 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 113,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 114,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 0.90 s recovery near station 3955 m. Yaw reached 95 degrees in a 12 to 13 m/s excursion. No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 115,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.88 s recovery near station 4035 m. Yaw reached 91 degrees in a 12 to 13 m/s excursion with 4 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 116,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.97 s recovery near station 4120 m. Yaw reached 88 degrees in a 12 to 10 m/s excursion with 5 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 117,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 118,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 119,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.25 s recovery near station 4348 m. Yaw reached 96 degrees in a 12 to 9 m/s excursion with 7 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 120,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.48 s recovery near station 5057 m. Yaw reached 180 degrees in a 41 to 12 m/s excursion with 9 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 121,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.30 s recovery near station 5113 m. Yaw reached 131 degrees in a 18 to 14 m/s excursion. No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 122,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 123,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.30 s recovery near station 5536 m. Yaw reached 108 degrees in a 22 to 12 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 124,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.15 s recovery near station 5605 m. Yaw reached 102 degrees in a 17 to 11 m/s excursion with 8 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 125,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.50 s recovery near station 5659 m. Yaw reached 110 degrees in a 23 to 13 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 126,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 9.10 s recovery near station 5738 m. Yaw reached 116 degrees in a 17 to 14 m/s excursion with 12 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 127,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.52 s recovery near station 56 m. Yaw reached 86 degrees in a 12 to 12 m/s excursion with 3 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 128,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.97 s recovery near station 123 m. Yaw reached 151 degrees in a 12 to 9 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 129,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.28 s recovery near station 461 m. Yaw reached 180 degrees in a 38 to 12 m/s excursion with 3 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 130,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 131,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.43 s recovery near station 636 m. Yaw reached 90 degrees in a 12 to 13 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 132,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.60 s recovery near station 712 m. Yaw reached 94 degrees in a 12 to 12 m/s excursion with 7 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 133,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 1.78 s recovery near station 781 m. Yaw reached 178 degrees in a 15 to 7 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 134,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.75 s recovery near station 817 m. Yaw reached 99 degrees in a 12 to 12 m/s excursion. No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 135,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "单车大角度打转并显著减速，出界期间几乎没有向前推进，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 136,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "单车大角度打转并显著减速，出界期间几乎没有向前推进，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 137,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 138,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 139,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.17 s recovery near station 1222 m. Yaw reached 142 degrees in a 12 to 12 m/s excursion. No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 140,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.37 s recovery near station 1301 m. Yaw reached 124 degrees in a 17 to 12 m/s excursion. No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 141,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 1.85 s recovery near station 1981 m. Yaw reached 178 degrees in a 34 to 11 m/s excursion with 5 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 142,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 143,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 18.40 s recovery near station 2139 m. Yaw reached 118 degrees in a 18 to 12 m/s excursion with 6 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 144,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 1.88 s recovery near station 3141 m. Yaw reached 179 degrees in a 36 to 12 m/s excursion with 9 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 145,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.58 s recovery near station 3184 m. Yaw reached 115 degrees in a 18 to 12 m/s excursion with 10 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 146,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.83 s recovery near station 3764 m. Yaw reached 180 degrees in a 31 to 12 m/s excursion with 3 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 147,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.08 s recovery near station 3829 m. Yaw reached 114 degrees in a 18 to 12 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 148,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 1.92 s recovery near station 4076 m. Yaw reached 179 degrees in a 28 to 12 m/s excursion with 3 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 149,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 7.35 s recovery near station 4125 m. Yaw reached 123 degrees in a 18 to 13 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 150,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.53 s recovery near station 5054 m. Yaw reached 180 degrees in a 41 to 12 m/s excursion with 7 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 151,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.77 s recovery near station 5111 m. Yaw reached 122 degrees in a 18 to 14 m/s excursion. No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 152,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.50 s recovery near station 5196 m. Yaw reached 121 degrees in a 17 to 12 m/s excursion. No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 153,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.32 s recovery near station 5535 m. Yaw reached 119 degrees in a 23 to 12 m/s excursion with 10 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 154,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.12 s recovery near station 5601 m. Yaw reached 79 degrees in a 17 to 13 m/s excursion with 10 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 155,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.42 s recovery near station 5664 m. Yaw reached 122 degrees in a 12 to 12 m/s excursion with 9 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 156,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.65 s recovery near station 5796 m. Yaw reached 110 degrees in a 12 to 12 m/s excursion with 2 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 157,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.05 s recovery near station 444 m. Yaw reached 179 degrees in a 40 to 12 m/s excursion with 6 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 158,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.40 s recovery near station 516 m. Yaw reached 111 degrees in a 18 to 11 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 159,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 6.47 s recovery near station 902 m. Yaw reached 108 degrees in a 28 to 12 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 160,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 6.30 s recovery near station 1062 m. Yaw reached 95 degrees in a 12 to 10 m/s excursion with 14 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 161,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.67 s recovery near station 1204 m. Yaw reached 100 degrees in a 12 to 12 m/s excursion. No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 162,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.28 s recovery near station 1350 m. Yaw reached 138 degrees in a 12 to 10 m/s excursion with 42 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 163,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.78 s recovery near station 1489 m. Yaw reached 179 degrees in a 14 to 9 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 164,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.73 s recovery near station 1544 m. Yaw reached 109 degrees in a 12 to 9 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 165,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.40 s recovery near station 1666 m. Yaw reached 114 degrees in a 12 to 12 m/s excursion with 2 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 166,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.93 s recovery near station 1736 m. Yaw reached 180 degrees in a 13 to 6 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 167,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.28 s recovery near station 1842 m. Yaw reached 177 degrees in a 14 to 11 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 168,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.33 s recovery near station 1905 m. Yaw reached 81 degrees in a 12 to 10 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 169,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.93 s recovery near station 1951 m. Yaw reached 110 degrees in a 12 to 12 m/s excursion with 3 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 170,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.97 s recovery near station 2002 m. Yaw reached 82 degrees in a 17 to 13 m/s excursion with 6 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 171,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 172,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.45 s recovery near station 2325 m. Yaw reached 118 degrees in a 12 to 11 m/s excursion with 4 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 173,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.62 s recovery near station 2398 m. Yaw reached 106 degrees in a 23 to 13 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 174,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.05 s recovery near station 2501 m. Yaw reached 130 degrees in a 12 to 12 m/s excursion with 2 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 175,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Yaw exceeded 100 degrees during the two seconds before this shallow breach. Its extended sector was 3.54 s slower and the car ran alone."
+  },
+  {
+    "incident_id": 176,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.28 s recovery near station 2753 m. Yaw reached 105 degrees in a 12 to 12 m/s excursion with 2 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 177,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.77 s recovery near station 3762 m. Yaw reached 180 degrees in a 32 to 12 m/s excursion with 8 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 178,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.15 s recovery near station 3822 m. Yaw reached 87 degrees in a 17 to 12 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 179,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.47 s recovery near station 3920 m. Yaw reached 162 degrees in a 14 to 11 m/s excursion with 7 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 180,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 6.33 s recovery near station 4009 m. Yaw reached 85 degrees in a 12 to 10 m/s excursion with 20 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 181,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.47 s recovery near station 4071 m. Yaw reached 176 degrees in a 12 to 9 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 182,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 6.00 s recovery near station 4191 m. Yaw reached 93 degrees in a 12 to 9 m/s excursion with 4 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 183,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 2.55 s recovery near station 5055 m. Yaw reached 180 degrees in a 41 to 12 m/s excursion with 8 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 184,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 3.50 s recovery near station 5112 m. Yaw reached 124 degrees in a 18 to 14 m/s excursion. No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 185,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 186,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 187,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 5.68 s recovery near station 5354 m. Yaw reached 91 degrees in a 13 to 12 m/s excursion with 6 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 188,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 1.82 s recovery near station 5433 m. Yaw reached 179 degrees in a 16 to 7 m/s excursion with 1 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 189,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 11.17 s recovery near station 5469 m. Yaw reached 103 degrees in a 12 to 11 m/s excursion with 13 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 190,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Reviewed the 4.13 s recovery near station 5603 m. Yaw reached 107 degrees in a 13 to 9 m/s excursion with 3 recorded barrier contact(s). No rival was close enough for a position gain. The spin and recovery provided no lasting time advantage."
+  },
+  {
+    "incident_id": 191,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "The car was recovering from a spin and ran wide at 12 m/s. It was already last, alone and slower than its clean core comparison."
+  },
+  {
+    "incident_id": 192,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 193,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "The last-place car spun almost 180 degrees, hit the wall four times and moved only about 47 m over 5.47 s. No other cars were active."
+  },
+  {
+    "incident_id": 194,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "The last-place car skidded across the finish at about 130 degrees of yaw and lost speed. There was no remaining opponent and no evidence of a shortcut to the line."
+  }
+]

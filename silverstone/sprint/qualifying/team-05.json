@@ -1,0 +1,3521 @@
+{
+  "schema_version": 3,
+  "track": "silverstone",
+  "laps": 2,
+  "seed": 42,
+  "control_hertz": 60,
+  "battery_capacity_joules": 4000000,
+  "standings": [
+    {
+      "car_id": "car-01",
+      "score": {
+        "completed_laps": 0,
+        "race_distance_meters": 59.90847457627118,
+        "last_lap_time_seconds": null,
+        "finish_time_seconds": null,
+        "penalty_seconds": 805.7333333333333,
+        "adjusted_finish_time_seconds": null
+      },
+      "retirement_reason": null,
+      "disqualified": false
+    }
+  ],
+  "events": [],
+  "incidents": [
+    {
+      "car_id": "car-01",
+      "time_seconds": 15.65,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 16.516666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 17.05,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 17.133333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 17.4,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 17.533333333333335,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 17.6,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 17.633333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 17.683333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 17.75,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 17.8,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 17.85,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 17.883333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 18.183333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 18.45,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 22.533333333333335,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 22.6,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 28.616666666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 29.516666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 29.583333333333332,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 29.95,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 34.75,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 34.75,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 45.7,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 52.36666666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 53.766666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 62.28333333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 63.016666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 63.166666666666664,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 63.43333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 63.583333333333336,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 63.7,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 63.733333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 63.86666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 64,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 66.31666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 66.46666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 66.51666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 66.8,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 66.93333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 67,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 67.06666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 67.2,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 77.85,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 78.21666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 78.95,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 87.06666666666666,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 92.16666666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 98.2,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 98.18333333333334,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 114.65,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 114.95,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 115,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 115.03333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 115.11666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 115.21666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 121.38333333333334,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 124.35,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 124.53333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 124.56666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 124.6,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 124.65,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 124.68333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 128.38333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 128.45,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 128.45,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 128.66666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 128.76666666666668,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 128.86666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 128.98333333333332,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 133.61666666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 139.21666666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 139.91666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 140.4,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 140.5,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 140.56666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 140.61666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 140.7,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 140.8,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 140.93333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 162.23333333333332,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 162.3,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 162.35,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 162.4,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 162.45,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 162.51666666666668,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 162.55,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 162.6,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 162.66666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 162.75,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 162.81666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 166.23333333333332,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 167.41666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 167.73333333333332,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 167.76666666666668,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 167.9,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 167.93333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 167.98333333333332,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 168.05,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 168.13333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 168.2,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 168.26666666666668,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 168.38333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 185.5,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 186.06666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 186.13333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 186.33333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 186.4,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 186.48333333333332,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 186.55,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 186.66666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 189.81666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 189.86666666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 195.95,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 196.05,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 201.81666666666666,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 202.83333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 203.18333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 203.5,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 203.58333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 203.65,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 207.98333333333332,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 208.81666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 209.21666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 209.38333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 209.48333333333332,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 209.56666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 209.73333333333332,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 214.86666666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 215.53333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 215.63333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 215.93333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 228.33333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 228.5,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 228.53333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 228.56666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 228.58333333333334,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 228.63333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 228.7,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 228.75,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 228.83333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 228.9,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 228.96666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 229.05,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 239.3,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 239.98333333333332,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 256.03333333333336,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 256.26666666666665,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 256.3333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 256.3833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 256.43333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 256.48333333333335,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 256.53333333333336,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 256.5833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 256.85,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 256.93333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 257.1166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 257.18333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 257.21666666666664,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 260.6166666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 265.75,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 265.9166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 281.9166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 282.15,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 284.15,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 287.9,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 287.98333333333335,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 288.1333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 288.1666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 288.55,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 305.1333333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 305.2,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 311.69743323028086,
+      "kind": "invalid_lap",
+      "detail": "Cleared 10 of 294 checkpoints, finish on road: True."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 315.0833333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 320.05,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 320.31666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 320.3,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 320.3833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 320.51666666666665,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 320.6166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 320.65,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 320.68333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 320.75,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 320.81666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 320.8833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 320.96666666666664,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 321.05,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 321.1333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 325.25,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 325.28333333333336,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 325.43333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 325.5,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 325.55,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 325.68333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 325.73333333333335,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 325.78333333333336,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 325.81666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 325.8666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 325.9166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 325.98333333333335,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 326.05,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 326.15,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 326.3,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 330.5,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 330.6,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 330.6333333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 330.75,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 347.01666666666665,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 347.3833333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 349.15,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 349.6666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 354.28333333333336,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 354.31666666666666,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 359.56666666666666,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 359.65,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 360.75,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 367.28333333333336,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 367.8,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 368.0833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 368.46666666666664,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 368.8666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 369.3,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 369.71666666666664,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 370.1666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 370.6333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 371.0833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 371.55,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 371.98333333333335,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 372.3333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 372.45,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 372.73333333333335,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 372.8666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 373.1166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 373.25,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 373.65,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 382.98333333333335,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 382.98333333333335,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 383.05,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 386.96666666666664,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 388.4166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 388.6166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 393.05,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 393.1666666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 393.68333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 393.93333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 394.03333333333336,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 394.06666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 394.1,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 394.15,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 394.18333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 394.21666666666664,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 394.26666666666665,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 394.3666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 394.48333333333335,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 399.06666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 399.06666666666666,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 418.31666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 418.5833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 418.6,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 418.6666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 418.7,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 418.78333333333336,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 418.8833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 425.1,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 428.23333333333335,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 432.01666666666665,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 432.0833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 432.0833333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 432.3333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 432.43333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 432.55,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 432.68333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 437.3,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 442.6166666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 442.95,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 443.85,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 444.1666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 444.3666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 444.48333333333335,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 444.5833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 444.7,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 449.1333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 449.1333333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 468.46666666666664,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 468.53333333333336,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 468.6166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 468.68333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 468.71666666666664,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 468.76666666666665,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 468.78333333333336,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 468.8333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 468.9166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 469.01666666666665,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 472.43333333333334,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 473.51666666666665,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 473.96666666666664,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 474.01666666666665,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 474.06666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 474.1,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 474.15,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 474.21666666666664,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 474.3,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 474.3666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 474.51666666666665,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 487.3666666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 488.0833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 488.5,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 493.7,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 493.7,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 499.8833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 499.98333333333335,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 505.4166666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 505.46666666666664,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 507.25,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 507.55,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 507.78333333333336,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 512.05,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 512.1,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 527.7166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 527.9166666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 528,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 528.05,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 528.05,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 528.1333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 528.2,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 528.2833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 528.35,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 528.4333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 528.5333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 531.8666666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 559.0666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 559.3,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 559.4166666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 559.4666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 559.5166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 559.5666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 559.6166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 559.6833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 559.9666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 560.0666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 560.2333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 560.2666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 563.6333333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 568.8333333333334,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 569.0166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 569.8166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 585.1166666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 585.3833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 587.5833333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 587.85,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 596.3666666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 597.1,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 597.1666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 597.2333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 597.4833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 603.85,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 603.9333333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 609.35,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 609.4833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 611.5666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 611.85,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 620.9333333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 625.8333333333334,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 626.1666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 626.3333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 626.9833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 630.6333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 630.85,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 630.8833333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 635.6676831908524,
+      "kind": "invalid_lap",
+      "detail": "Cleared 2 of 294 checkpoints, finish on road: True."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 642.3,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 642.4666666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 642.6333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 642.6666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 642.7666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 642.8666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 642.9333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 642.9666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 643.9166666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 647.2666666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 648.1833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 648.5166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 648.75,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 648.7833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 648.8166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 648.85,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 648.9,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 648.9666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 649.0666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 649.1666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 649.2333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 649.3333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 653.6333333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 653.7,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 666.55,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 680.8333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 680.9666666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 693.55,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 694.7666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 698.1166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 698.2166666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 710.6666666666666,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 710.95,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 711.65,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 711.7333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 711.8,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 711.85,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 711.9,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 711.95,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 711.9833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.0333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.0833333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.1166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.15,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.2,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.2333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.2666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.3,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.3333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.3666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.4166666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.4833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.5166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.5666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.6166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.65,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.7166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.75,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.8333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.8833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 712.9333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 713.2333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 713.5166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 723.1166666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 723.4,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 723.5,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 723.55,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 723.5833333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 723.6333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 723.6833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 723.7166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 723.7833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 723.85,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 723.9166666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 723.9833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.05,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.1,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.1666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.2166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.2833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.3333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.3666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.4166666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.4833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.5333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.5666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.6,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.6333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.6666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.7,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.7333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.7833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.8166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.8666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.9166666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 724.95,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 725.0166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 725.0666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 725.1166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 725.1833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 725.25,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 725.55,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 725.85,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 734.95,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 735.1,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 741.9,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 751.7333333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 751.9666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 752.7833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 755.2166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 760.6,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 760.7166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 768.9833333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 775.2833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 775.35,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 790.3166666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 790.4833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 793.05,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 796.3,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 796.4833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 825.2833333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 825.8666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 825.95,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 826.0166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 826.1,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 826.2166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 826.25,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 826.3,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 826.3833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 826.4333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 829.5833333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 829.65,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 835.6333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 835.6333333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 841.8166666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 844.8166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 844.9333333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 849.4333333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 852.35,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 852.3833333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 859.5166666666667,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 859.5666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 860.7333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 869.25,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 869.45,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 878.8333333333334,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 879.2666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 881.2666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 881.5,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 881.6833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 886.5,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 904.6333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 904.7333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 904.7833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 904.8333333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 904.8666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 904.85,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 904.9166666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 904.9666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 905.2166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 905.2833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 905.65,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 909.05,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 914.35,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 914.5833333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 914.85,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 914.9333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 924.8,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 925.3166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 925.4666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 925.5333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 925.6166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 925.7,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 925.7666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 925.85,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 925.9333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 926.0333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 926.1166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 926.2333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 926.35,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 926.5,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 926.7,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 927.15,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 927.5833333333334,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 940.4,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 940.4833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 940.7,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 940.75,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 940.7833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 941.15,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 941.4666666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 946.35,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 946.4833333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 963.75,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 964.0166666666667,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 964.15,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 966.2,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 966.45,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 970.8300630788009,
+      "kind": "invalid_lap",
+      "detail": "Cleared 17 of 294 checkpoints, finish on road: True."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 976.1833333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 977.0333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 983.55,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 983.5333333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 995.35,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 1012.6333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 1013,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 1014.95,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 1019.4833333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 1019.5333333333333,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 1019.5333333333333,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 1024.1666666666665,
+      "kind": "off_track",
+      "detail": "Outside the racing surface past the grace period. Time penalty accrues at 2 s/s."
+    },
+    {
+      "car_id": "car-01",
+      "time_seconds": 1024.8666666666666,
+      "kind": "wall_contact",
+      "detail": "Car touched a track barrier."
+    }
+  ],
+  "collision_incidents": [],
+  "collision_rulings": [],
+  "vehicle_spec": "f1_2026_silverstone"
+}

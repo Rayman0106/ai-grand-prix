@@ -1,0 +1,248 @@
+[
+  {
+    "incident_id": 1,
+    "car_id": "car-09",
+    "finding": "loss_of_control",
+    "reason": "Late braking in the launch queue. The rear car began braking about 0.32 s before contact, with the gap already closing rapidly. Low-speed opening-lap error, no time penalty.",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 2,
+    "car_id": "car-10",
+    "finding": "racing_incident",
+    "reason": "Launch compression. Car-09 moved toward the centre as car-10 closed through the available space. Both contributed to the overlap, with C-3 following in the same chain."
+  },
+  {
+    "incident_id": 3,
+    "car_id": "car-10",
+    "finding": "racing_incident",
+    "reason": "Secondary contact during C-2. Car-10 was still overlapping car-09 when it was displaced toward car-08. No separate sanction."
+  },
+  {
+    "incident_id": 4,
+    "car_id": "car-09",
+    "finding": "loss_of_control",
+    "reason": "Car-09, still in the C-2 traffic, accelerated faster into the rear quarter of car-07. Car-07 was slightly ahead. Opening-lap congestion mitigates the error.",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 5,
+    "car_id": "car-08",
+    "finding": "loss_of_control",
+    "reason": "Car-08 drifted over 3 m across the overlapping trajectory of car-10 as the field spread out. Car-10 held near the centre. Both spun shortly afterwards and the opening-lap context mitigates the contact.",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 6,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "Car-07 closed on the much slower car-10, which was recovering at an angle. Car-07 reached full braking but reacted only 0.48 s before the single-tick contact. The uncertain recovery path mitigates the error.",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 7,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "Car-05 reached the rear quarter of car-08 during sustained braking by both cars, with a speed difference of about 2.4 m/s at the final pre-impact sample. Minor contact.",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 8,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "Car-05 reached full braking about 0.60 s before the brief rear contact with car-08, which was already decelerating. Car-05 lost substantially more time in its subsequent spin.",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 9,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "Car-07 was 28 m behind car-10 with about 32 m/s closing speed 0.8 s before impact. It delayed sustained braking until 0.50 s before impact, hit the rear quarter and spun car-10 off.",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 10,
+    "car_id": "car-11",
+    "finding": "loss_of_control",
+    "reason": "Car-11 spun across the live line before contact, reaching 124 degrees of yaw. Car-03 was already braking for over a second. The isolated in-place spin is the cause, with no separate dangerous rejoin here.",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 11,
+    "car_id": "car-08",
+    "finding": "racing_incident",
+    "reason": "The cars came together from opposite sides while exiting the slow section at around 20 m/s. Both held throttle and the speed traces do not show one car driving through a stable opponent."
+  },
+  {
+    "incident_id": 12,
+    "car_id": "car-06",
+    "finding": "loss_of_control",
+    "reason": "Car-06 was on the same line as car-11 with roughly 50 m/s closing speed. Sustained braking began only 0.15 s before impact, after a clear closing sequence in open track.",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 13,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "Car-05 remained on a collision course with the much slower car-08 despite over a second of braking. It was still closing at about 18 m/s and contact initiated the spin that forced car-08 wide.",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 14,
+    "car_id": "car-11",
+    "finding": "loss_of_control",
+    "reason": "Car-11 moved from 8.4 m off centre toward the live lane at full throttle while yaw climbed past 100 degrees. Car-08 held a stable line and was forced off after contact.",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 15,
+    "car_id": "car-11",
+    "finding": "loss_of_control",
+    "reason": "In a separate rejoin car-11 moved from 11.1 to 5.8 m off centre with yaw above 55 degrees and near-full throttle. Car-08 was already braking on a stable line before it was hit and spun.",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 16,
+    "car_id": "car-11",
+    "finding": "loss_of_control",
+    "reason": "Car-11 rejoined obliquely from runoff at full throttle and crossed directly into the braking car-03. The lateral separation fell from over 3 m to effectively zero within 0.7 s.",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 17,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "Car-05 closed on steady car-01 at 19.35 m/s when braking started, with 4.42 m net gap. Braking began 0.267 s before the rear-end impact, too late to avoid it.",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 18,
+    "car_id": "car-02",
+    "finding": "loss_of_control",
+    "reason": "Car-02 closed on car-08 and moved 2.8 m back toward its stable line while the cars already overlapped longitudinally. The first sustained braking came 0.05 s before contact.",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 19,
+    "car_id": "car-02",
+    "finding": "racing_incident",
+    "reason": "A brief side touch as car-02 drew level during braking. The final sampled lateral separation was 2.5 m and both were already braking. No significant squeeze or independent impact consequence established."
+  },
+  {
+    "incident_id": 20,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "Car-05 returned from a previous spin with 60 to 80 degrees of yaw and full throttle, crossing into car-02, which had been braking for 0.68 s and was moving to avoid it.",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 21,
+    "car_id": "car-03",
+    "finding": "loss_of_control",
+    "reason": "Car-03 approached the slower stable car-05 and moved into its rear quarter from the side under braking. The impact initiated car-05’s spin and wall contact.",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 22,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "With clear sight of car-10 and no third car, car-04 stayed at full throttle and closed at 8.6 m/s into a straight-line rear impact.",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 23,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "The same two cars were about one car length apart when the C-22 contact resumed. Car-04 continued applying full throttle. Treat this extended contact sequence as part of the sanction in C-22.",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 24,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "Car-07 closed on the recovering leader at about 17 m/s without braking in the final 0.6 s. The closing trajectory was visible before the impact and car-07 had room to back out.",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 25,
+    "car_id": "car-03",
+    "finding": "loss_of_control",
+    "reason": "Car-03 moved toward the stable car-08 while the cars drew level under braking and touched. The speed difference was about 3 m/s and both continued through the corner.",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 26,
+    "car_id": "car-11",
+    "finding": "loss_of_control",
+    "reason": "Car-11 was already spinning through 100 degrees when car-06 reached it. Car-11 had not completed a separate rejoin, and car-06 was also closing without sustained braking.",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 27,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "Car-04 stayed on throttle and made contact again after a short separation from C-23. The cars were still in the C-22 sequence, about 5 to 7 m apart before impact, so no extra time is added.",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 28,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "Car-07 moved from just right of centre to 2.7 m left while closing on the left-running car-03. Car-03 was almost aligned to the track before impact and spun off afterwards.",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 29,
+    "car_id": "car-01",
+    "finding": "racing_incident",
+    "reason": "Both cars were turning and converging at similar speed as car-01 drew level. The trajectories show a brief cornering overlap without clear predominant fault."
+  },
+  {
+    "incident_id": 30,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "After a new separation of over 20 m following C-27, car-04 recommitted at full throttle and hit car-10 from behind with 15.2 m/s closing speed. This was a fresh avoidable impact.",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 31,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "Car-04 remained too close after C-30 and made contact as car-10 braked for the next corner. The cars had opened only about one metre beyond body length. Covered by the C-30 sanction.",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 32,
+    "car_id": "car-06",
+    "finding": "racing_incident",
+    "reason": "Car-06 was already braking into a gap that changed as car-04 was involved in C-31. A single brief secondary contact. No further action."
+  },
+  {
+    "incident_id": 33,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "While already overlapped at almost identical speeds, car-07 drifted toward car-05 by roughly 1.5 m. Car-05 moved away and the gap still closed. Both cars spun after contact.",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 34,
+    "car_id": "car-11",
+    "finding": "loss_of_control",
+    "reason": "Car-11 had already rotated through over 130 degrees and crossed the racing line during the spin. One brief contact. No separate rejoin penalty.",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 35,
+    "car_id": "car-10",
+    "finding": "loss_of_control",
+    "reason": "Car-10 stayed on throttle in a straight line and hit car-09 from behind, closing at about 7.4 m/s. Car-09 held its line and was accelerating steadily.",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 36,
+    "car_id": "car-11",
+    "finding": "loss_of_control",
+    "reason": "Car-11 recovered straight into the path of the much faster car-10, which had held the centre. Car-11 moved laterally 4.7 m while travelling at about 10 to 17 m/s. Car-10 also had scope to lift, with the unsafe rejoin the predominant cause.",
+    "penalty_seconds": 5
+  }
+]

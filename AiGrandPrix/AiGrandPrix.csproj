@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Core/StintegyEVO.Core.csproj" />
+    <ProjectReference Include="../mods/official/official.csproj" />
+    <Content Include="../mods/official/data/circuits/silverstone/circuit.json;../mods/official/data/circuits/silverstone/track.csv;../mods/official/data/circuits/silverstone/LICENSE.LGPL-3.0" Link="silverstone/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="python/*.py" CopyToOutputDirectory="PreserveNewest" Condition="'$(ParticipantKit)' != 'true'" />
+  </ItemGroup>
+  <PropertyGroup Condition="'$(ParticipantKit)' == 'true'">
+    <DefineConstants>$(DefineConstants);PARTICIPANT_KIT</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(ParticipantKit)' == 'true'">
+    <Compile Remove="BaselineDriver.cs" />
+  </ItemGroup>
+</Project>

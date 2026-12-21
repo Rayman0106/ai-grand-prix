@@ -1,0 +1,28 @@
+{
+  "schema_version": 3,
+  "track": "silverstone",
+  "laps": 2,
+  "seed": 42,
+  "control_hertz": 60,
+  "battery_capacity_joules": 4000000,
+  "standings": [
+    {
+      "car_id": "car-01",
+      "score": {
+        "completed_laps": 2,
+        "race_distance_meters": 11782,
+        "last_lap_time_seconds": 117.47700818938513,
+        "finish_time_seconds": 239.5351687149455,
+        "penalty_seconds": 0,
+        "adjusted_finish_time_seconds": 239.5351687149455
+      },
+      "retirement_reason": null,
+      "disqualified": false
+    }
+  ],
+  "events": [],
+  "incidents": [],
+  "collision_incidents": [],
+  "collision_rulings": [],
+  "vehicle_spec": "f1_2026_silverstone"
+}

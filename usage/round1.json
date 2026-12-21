@@ -1,0 +1,146 @@
+{
+  "team-01": {
+    "input_tokens": 34797600,
+    "cached_input_tokens": 34625152,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 83306,
+    "reasoning_output_tokens": 37974,
+    "total_tokens": 34880906,
+    "responses": 221,
+    "api_equivalent_usd": 4.640471
+  },
+  "team-02": {
+    "input_tokens": 738690,
+    "cache_read_tokens": 19877620,
+    "output_tokens": 232630,
+    "responses": 82,
+    "total_tokens": 20848940,
+    "api_equivalent_usd": 8.687163
+  },
+  "team-03": {
+    "input_tokens": 254,
+    "output_tokens": 145206,
+    "cache_read_input_tokens": 27877201,
+    "cache_creation_input_tokens": 278083,
+    "thinking_tokens": 57799,
+    "ephemeral_1h_input_tokens": 278083,
+    "ephemeral_5m_input_tokens": 0,
+    "responses": 124,
+    "total_tokens": 28300744,
+    "api_equivalent_usd": 10.70524
+  },
+  "team-04": {
+    "input_tokens": 12750399,
+    "cached_input_tokens": null,
+    "cache_write_input_tokens": null,
+    "output_tokens": 156360,
+    "reasoning_output_tokens": 111400,
+    "known_reasoning_output_tokens": 111400,
+    "responses_with_reasoning_count": 139,
+    "total_tokens": 12906759,
+    "responses": 139,
+    "api_equivalent_estimate_cny_at_97_percent_cache": 10.91366813,
+    "api_equivalent_estimate_usd_at_97_percent_cache": 1.64007381,
+    "api_equivalent_scenarios_cny_by_cache_fraction": {
+      "0": 40.596597,
+      "0.95": 11.52568728,
+      "0.97": 10.91366813,
+      "0.995": 10.14864419
+    }
+  },
+  "team-05": {
+    "input_tokens": 18455463,
+    "cached_input_tokens": null,
+    "cache_write_input_tokens": null,
+    "output_tokens": 401721,
+    "reasoning_output_tokens": null,
+    "known_reasoning_output_tokens": 365650,
+    "responses_with_reasoning_count": 109,
+    "total_tokens": 18857184,
+    "responses": 134,
+    "api_equivalent_estimate_cny_at_97_percent_cache": 3.9507278,
+    "api_equivalent_estimate_usd_at_97_percent_cache": 0.5937037,
+    "api_equivalent_scenarios_cny_by_cache_fraction": {
+      "0": 20.062347,
+      "0.95": 4.28292614,
+      "0.97": 3.9507278,
+      "0.995": 3.53547988
+    }
+  },
+  "team-07": {
+    "input_tokens": 10189289,
+    "cached_input_tokens": null,
+    "cache_write_input_tokens": null,
+    "output_tokens": 63354,
+    "reasoning_output_tokens": 32251,
+    "known_reasoning_output_tokens": 32251,
+    "responses_with_reasoning_count": 84,
+    "total_tokens": 10252643,
+    "responses": 84,
+    "api_equivalent_estimate_cny_at_97_percent_cache": 23.98656202,
+    "api_equivalent_estimate_usd_at_97_percent_cache": 3.60462969,
+    "api_equivalent_scenarios_cny_by_cache_fraction": {
+      "0": 83.288224,
+      "0.95": 25.2092767,
+      "0.97": 23.98656202,
+      "0.995": 22.45816867
+    }
+  },
+  "team-08": {
+    "input_tokens": 10152258,
+    "cached_input_tokens": null,
+    "cache_write_input_tokens": null,
+    "output_tokens": 111507,
+    "reasoning_output_tokens": 76741,
+    "known_reasoning_output_tokens": 76741,
+    "responses_with_reasoning_count": 122,
+    "total_tokens": 10263765,
+    "responses": 122,
+    "api_equivalent_estimate_cny_at_97_percent_cache": 11.31473253,
+    "api_equivalent_estimate_usd_at_97_percent_cache": 1.70034458,
+    "api_equivalent_scenarios_cny_by_cache_fraction": {
+      "0": 104.86779,
+      "0.95": 13.24366155,
+      "0.97": 11.31473253,
+      "0.995": 8.90357125
+    }
+  },
+  "team-10": {
+    "input_tokens": 10389213,
+    "cached_input_tokens": null,
+    "cache_write_input_tokens": null,
+    "output_tokens": 93997,
+    "reasoning_output_tokens": 70280,
+    "known_reasoning_output_tokens": 70280,
+    "responses_with_reasoning_count": 80,
+    "total_tokens": 10483210,
+    "responses": 80,
+    "api_equivalent_estimate_cny_at_97_percent_cache": 1.75094959,
+    "api_equivalent_estimate_usd_at_97_percent_cache": 0.26312753,
+    "api_equivalent_scenarios_cny_by_cache_fraction": {
+      "0": 31.731621,
+      "0.95": 2.36910776,
+      "0.97": 1.75094959,
+      "0.995": 0.97825187
+    }
+  },
+  "team-11": {
+    "input_tokens": 25569255,
+    "cached_input_tokens": null,
+    "cache_write_input_tokens": null,
+    "output_tokens": 117071,
+    "reasoning_output_tokens": null,
+    "known_reasoning_output_tokens": null,
+    "responses_with_reasoning_count": 0,
+    "total_tokens": 25686326,
+    "responses": 181,
+    "api_equivalent_estimate_cny_at_97_percent_cache": 16.39172562,
+    "api_equivalent_estimate_usd_at_97_percent_cache": 2.46330011,
+    "api_equivalent_scenarios_cny_by_cache_fraction": {
+      "0": 181.326205,
+      "0.95": 19.79243654,
+      "0.97": 16.39172562,
+      "0.995": 12.14083698
+    }
+  }
+}

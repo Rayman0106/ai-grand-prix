@@ -1,0 +1,126 @@
+{
+  "type": "observation",
+  "version": 1,
+  "tick": 0,
+  "time_seconds": 0,
+  "delta_seconds": 0.016666668,
+  "completed_laps": 0,
+  "race_laps": 1,
+  "pit_phase": "racing",
+  "race_modes": {
+    "straight_mode": false,
+    "overtake": false,
+    "power_limited": false,
+    "recharge_remaining_joules": 8000000,
+    "lap_recharge_limit_joules": 8000000
+  },
+  "self": {
+    "id": "car-01",
+    "x": 47.7175,
+    "y": -74.09066,
+    "heading_radians": -0.9449074,
+    "speed_mps": 0,
+    "track_s": 88,
+    "track_d": 4.7500014,
+    "race_distance_meters": -10,
+    "steering": {
+      "speed_meters_per_second": 0,
+      "wheel_base_meters": 3.1,
+      "front_arm_meters": 1.705,
+      "rear_arm_meters": 1.3949999,
+      "front_grip_accel": 8.880801,
+      "rear_grip_accel": 10.854314,
+      "front_peak_slip_angle_ratio": 1.35,
+      "curvature_feedback_gain": 0.5,
+      "max_steer_angle_radians": 0.8,
+      "actual_lateral_accel": 0,
+      "actual_curvature": 0,
+      "curvature_demand_scale": 0.99958366,
+      "road_lateral_demand": 0.28291687
+    },
+    "capabilities": {
+      "mass_kg": 768,
+      "max_curvature_request": 0.32,
+      "max_steer_angle_radians": 0.8,
+      "steer_rate_limit_radians_per_second": 1.047,
+      "max_drive_acceleration": 12,
+      "available_drive_acceleration": 12,
+      "output_availability": 1
+    },
+    "maximum_brake_deceleration_mps2": 57,
+    "tires": [
+      {
+        "surface_temp_c": 70,
+        "core_temp_c": 70,
+        "wear": 0,
+        "load_n": 0,
+        "surface_grip": 1,
+        "window": {
+          "compound": "grand_prix:formula/medium",
+          "ideal_surface_low_c": 85,
+          "ideal_surface_high_c": 115,
+          "core_overheat_c": 112
+        }
+      },
+      {
+        "surface_temp_c": 70,
+        "core_temp_c": 70,
+        "wear": 0,
+        "load_n": 0,
+        "surface_grip": 1,
+        "window": {
+          "compound": "grand_prix:formula/medium",
+          "ideal_surface_low_c": 85,
+          "ideal_surface_high_c": 115,
+          "core_overheat_c": 112
+        }
+      },
+      {
+        "surface_temp_c": 70,
+        "core_temp_c": 70,
+        "wear": 0,
+        "load_n": 0,
+        "surface_grip": 1,
+        "window": {
+          "compound": "grand_prix:formula/medium",
+          "ideal_surface_low_c": 85,
+          "ideal_surface_high_c": 115,
+          "core_overheat_c": 112
+        }
+      },
+      {
+        "surface_temp_c": 70,
+        "core_temp_c": 70,
+        "wear": 0,
+        "load_n": 0,
+        "surface_grip": 1,
+        "window": {
+          "compound": "grand_prix:formula/medium",
+          "ideal_surface_low_c": 85,
+          "ideal_surface_high_c": 115,
+          "core_overheat_c": 112
+        }
+      }
+    ],
+    "compound": "grand_prix:formula/medium",
+    "battery_fraction": 1,
+    "yaw_rate_radians_per_second": 0,
+    "sideslip_angle_radians": 0,
+    "air_velocity_deficit": 0
+  },
+  "cars": [
+    {
+      "id": "car-01",
+      "x": 47.7175,
+      "y": -74.09066,
+      "velocity_x": 0,
+      "velocity_y": 0,
+      "heading_radians": -0.9449074,
+      "speed_mps": 0,
+      "track_s": 88,
+      "track_d": 4.7500014,
+      "race_distance_meters": -10,
+      "pit_phase": "racing"
+    }
+  ]
+}

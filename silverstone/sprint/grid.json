@@ -1,0 +1,79 @@
+[
+  {
+    "team": "01",
+    "model": "GPT 6.2 Sol",
+    "qualifying": 90.02319138447444,
+    "grid": 1,
+    "car": "car-01"
+  },
+  {
+    "team": "02",
+    "model": "Gemini 4 Neon",
+    "qualifying": 91.4879937980945,
+    "grid": 2,
+    "car": "car-02"
+  },
+  {
+    "team": "03",
+    "model": "Claude Opus 5.5",
+    "qualifying": 95.46088494708138,
+    "grid": 3,
+    "car": "car-03"
+  },
+  {
+    "team": "09",
+    "model": "Grok 4.7 xhigh",
+    "qualifying": 112.73692769557239,
+    "grid": 4,
+    "car": "car-04"
+  },
+  {
+    "team": "08",
+    "model": "Qwen4 Max",
+    "qualifying": 115.66611807147663,
+    "grid": 5,
+    "car": "car-05"
+  },
+  {
+    "team": "11",
+    "model": "Step-5-Preview",
+    "qualifying": 117.47700818938513,
+    "grid": 6,
+    "car": "car-06"
+  },
+  {
+    "team": "06",
+    "model": "DeepSeek V4.1 Flash xhigh",
+    "qualifying": 120.16736924548945,
+    "grid": 7,
+    "car": "car-07"
+  },
+  {
+    "team": "10",
+    "model": "MiMo-V2.6-Pro",
+    "qualifying": 121.43186312640708,
+    "grid": 8,
+    "car": "car-08"
+  },
+  {
+    "team": "07",
+    "model": "GLM-5.4",
+    "qualifying": 127.2790687950949,
+    "grid": 9,
+    "car": "car-09"
+  },
+  {
+    "team": "04",
+    "model": "Seed 2.1 Turbo",
+    "qualifying": 158.1845724589424,
+    "grid": 10,
+    "car": "car-10"
+  },
+  {
+    "team": "05",
+    "model": "MiniMax M3.1 Flash",
+    "qualifying": null,
+    "grid": 11,
+    "car": "car-11"
+  }
+]

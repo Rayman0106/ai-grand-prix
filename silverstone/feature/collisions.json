@@ -1,0 +1,1320 @@
+[
+  {
+    "incident_id": 1,
+    "car_id": "car-04",
+    "finding": "racing_incident",
+    "reason": "car-04 与 car-05 接触。两车接触前的速度为 14.0 / 15.9 m/s，纵向中心差 0.25 米，横向中心差 3.07 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 2,
+    "car_id": "car-08",
+    "finding": "loss_of_control",
+    "reason": "Step 从后方闭合但已经短暂制动。起步队列压缩且接触仅一瞬，无进一步罚时。",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 3,
+    "car_id": "car-06",
+    "finding": "racing_incident",
+    "reason": "car-06 与 car-07 接触。两车接触前的速度为 14.2 / 13.8 m/s，纵向中心差 2.89 米，横向中心差 2.09 米。同时间窗另有 C-2。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 4,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "MiMo 路线稳定。DeepSeek 在接近速度 56.5 m/s、净空约 18.3 米时才开始持续制动，接触前仍以 42.8 m/s 逼近。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 5,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "Qwen 出界后仍以高油门横向回线超过 6 米，撞上只缓慢收线的 Step。即使在第一圈也可先控制回线。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 6,
+    "car_id": "car-03",
+    "finding": "racing_incident",
+    "reason": "car-03 与 car-04 接触。两车接触前的速度为 20.7 / 10.7 m/s，纵向中心差 4.54 米，横向中心差 3.23 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 7,
+    "car_id": "car-10",
+    "finding": "racing_incident",
+    "reason": "car-10 与 car-11 接触。两车接触前的速度为 11.2 / 10.6 m/s，纵向中心差 4.84 米，横向中心差 0.35 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 8,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-06 接触。两车接触前的速度为 17.4 / 28.0 m/s，纵向中心差 6.29 米，横向中心差 1.47 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 9,
+    "car_id": "car-10",
+    "finding": "racing_incident",
+    "reason": "car-10 与 car-11 接触。两车接触前的速度为 11.3 / 10.8 m/s，纵向中心差 4.88 米，横向中心差 0.07 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 10,
+    "car_id": "car-08",
+    "finding": "racing_incident",
+    "reason": "car-08 与 car-11 接触。两车接触前的速度为 12.1 / 12.5 m/s，纵向中心差 4.89 米，横向中心差 0.45 米。同时间窗另有 C-9。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 11,
+    "car_id": "car-08",
+    "finding": "racing_incident",
+    "reason": "car-08 与 car-11 接触。两车接触前的速度为 12.9 / 14.3 m/s，纵向中心差 4.96 米，横向中心差 0.50 米。同时间窗另有 C-9。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 12,
+    "car_id": "car-03",
+    "finding": "racing_incident",
+    "reason": "car-03 与 car-06 接触。两车接触前的速度为 52.9 / 36.7 m/s，纵向中心差 0.10 米，横向中心差 3.05 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 13,
+    "car_id": "car-03",
+    "finding": "loss_of_control",
+    "reason": "Claude 以约 29 m/s 的速度差接近，向 Grok 的线路横移约 4.5 米，接触后失控。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 14,
+    "car_id": "car-07",
+    "finding": "racing_incident",
+    "reason": "car-07 与 car-09 接触。两车接触前的速度为 24.9 / 24.3 m/s，纵向中心差 4.84 米，横向中心差 0.09 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 15,
+    "car_id": "car-07",
+    "finding": "racing_incident",
+    "reason": "car-07 与 car-09 接触。两车接触前的速度为 21.1 / 22.3 m/s，纵向中心差 4.54 米，横向中心差 2.21 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 16,
+    "car_id": "car-07",
+    "finding": "racing_incident",
+    "reason": "car-07 与 car-09 接触。两车接触前的速度为 28.5 / 26.6 m/s，纵向中心差 4.88 米，横向中心差 1.36 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 17,
+    "car_id": "car-09",
+    "finding": "loss_of_control",
+    "reason": "GLM 在前序接触后已经失控，Qwen 与其短暂擦碰。接触并非独立的可罚动作。",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 18,
+    "car_id": "car-01",
+    "finding": "loss_of_control",
+    "reason": "GPT 在制动中横移约 3.8 米，撞到走线近乎恒定的 MiniMax 后部，接触前速度差约 20 m/s，双车随后失控。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 19,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "DeepSeek 制动约 0.15 秒后接触。它以约 24 m/s 的速度差驶向较早制动的 Grok，后者随后严重偏航。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 20,
+    "car_id": "car-03",
+    "finding": "loss_of_control",
+    "reason": "Claude 在追近过程中向 MiMo 稳定的线路横移约 5.1 米，最终速度差约 19 m/s，MiMo 随后失控。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 21,
+    "car_id": "car-11",
+    "finding": "loss_of_control",
+    "reason": "Seed 追及极慢的 Step，但整个可见窗保持全制动，附近也有其他赛车。归为追尾，证据不足以认定当时仍能回避。",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 22,
+    "car_id": "car-03",
+    "finding": "racing_incident",
+    "reason": "car-03 与 car-05 接触。两车接触前的速度为 60.2 / 48.3 m/s，纵向中心差 3.49 米，横向中心差 3.38 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 23,
+    "car_id": "car-02",
+    "finding": "racing_incident",
+    "reason": "car-02 与 car-08 接触。两车接触前的速度为 68.0 / 69.5 m/s，纵向中心差 4.11 米，横向中心差 1.98 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 24,
+    "car_id": "car-03",
+    "finding": "racing_incident",
+    "reason": "car-03 与 car-06 接触。两车接触前的速度为 23.9 / 12.2 m/s，纵向中心差 6.94 米，横向中心差 1.94 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 25,
+    "car_id": "car-06",
+    "finding": "loss_of_control",
+    "reason": "Grok 从赛道外在超过 100° 的偏航中以较高油门回入行车区域。DeepSeek 已横向躲避仍发生碰撞。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 26,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "MiniMax 低幅横移。DeepSeek 未制动，从 14 米外接近并改变线路压向前车后侧，MiniMax 随后显著偏航。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 27,
+    "car_id": "car-04",
+    "finding": "racing_incident",
+    "reason": "car-04 与 car-11 接触。两车接触前的速度为 58.3 / 30.9 m/s，纵向中心差 6.41 米，横向中心差 3.13 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 28,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 14.94 m/s，纵向中心距离 6.76 米。首次接触前，后车沿同一轨迹持续逼近前车。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 29,
+    "car_id": "car-03",
+    "finding": "racing_incident",
+    "reason": "car-03 与 car-08 接触。两车接触前的速度为 25.1 / 23.8 m/s，纵向中心差 5.11 米，横向中心差 1.35 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 30,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "Seed 稳定低速通过。MiMo 开始持续制动时仍以 38.4 m/s 逼近，观测相对减速低于避免追尾所需值，双车随即偏航。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 31,
+    "car_id": "car-01",
+    "finding": "racing_incident",
+    "reason": "car-01 与 car-11 接触。两车接触前的速度为 53.1 / 39.5 m/s，纵向中心差 6.32 米，横向中心差 1.04 米。同时间窗另有 C-30。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 32,
+    "car_id": "car-07",
+    "finding": "racing_incident",
+    "reason": "car-07 与 car-10 接触。两车接触前的速度为 28.3 / 19.6 m/s，纵向中心差 6.20 米，横向中心差 0.29 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 33,
+    "car_id": "car-02",
+    "finding": "racing_incident",
+    "reason": "car-02 与 car-07 接触。两车接触前的速度为 16.9 / 12.0 m/s，纵向中心差 1.48 米，横向中心差 3.62 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 34,
+    "car_id": "car-06",
+    "finding": "racing_incident",
+    "reason": "car-06 与 car-08 接触。两车接触前的速度为 36.1 / 29.1 m/s，纵向中心差 5.61 米，横向中心差 1.35 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 35,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 15.35 m/s，纵向中心距离 5.63 米。首次接触前，后车沿同一轨迹持续逼近前车。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 36,
+    "car_id": "car-08",
+    "finding": "racing_incident",
+    "reason": "car-08 与 car-09 接触。两车接触前的速度为 20.6 / 23.9 m/s，纵向中心差 4.02 米，横向中心差 2.70 米。同时间窗另有 C-34。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 37,
+    "car_id": "car-08",
+    "finding": "racing_incident",
+    "reason": "car-08 与 car-09 接触。两车接触前的速度为 16.6 / 20.7 m/s，纵向中心差 3.26 米，横向中心差 2.57 米。同时间窗另有 C-38。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 38,
+    "car_id": "car-06",
+    "finding": "racing_incident",
+    "reason": "car-06 与 car-08 接触。两车接触前的速度为 20.4 / 17.4 m/s，纵向中心差 5.17 米，横向中心差 1.04 米。同时间窗另有 C-37。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 39,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "DeepSeek 在直线末段以约 27 m/s 速度差逼近 Grok，起始净距约 24 米，仅有瞬时制动。C-40 和 C-41 另作这一连环接触的后续处理。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 40,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "与 C-39 间隔约 0.4 秒，DeepSeek 尚未脱离原接触，连环事故的后续。",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 41,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "与 C-39 间隔不足一秒，DeepSeek 尚在同一连环接触中，无额外罚时。",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 42,
+    "car_id": "car-03",
+    "finding": "racing_incident",
+    "reason": "car-03 与 car-10 接触。两车接触前的速度为 32.2 / 22.1 m/s，纵向中心差 1.33 米，横向中心差 1.94 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 43,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "Qwen 几乎与 Seed 完全同线，保持全油门，碰撞前速度差约 22 m/s。Seed 已经制动。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 44,
+    "car_id": "car-06",
+    "finding": "racing_incident",
+    "reason": "car-06 与 car-08 接触。两车接触前的速度为 72.5 / 65.9 m/s，纵向中心差 5.69 米，横向中心差 0.01 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 45,
+    "car_id": "car-06",
+    "finding": "racing_incident",
+    "reason": "car-06 与 car-08 接触。两车接触前的速度为 74.0 / 73.0 m/s，纵向中心差 4.89 米，横向中心差 0.07 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 46,
+    "car_id": "car-08",
+    "finding": "racing_incident",
+    "reason": "car-08 与 car-09 接触。两车接触前的速度为 56.2 / 44.9 m/s，纵向中心差 6.04 米，横向中心差 0.21 米。同时间窗另有 C-45。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 47,
+    "car_id": "car-06",
+    "finding": "racing_incident",
+    "reason": "car-06 与 car-08 接触。两车接触前的速度为 67.7 / 64.7 m/s，纵向中心差 5.24 米，横向中心差 0.27 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 48,
+    "car_id": "car-06",
+    "finding": "racing_incident",
+    "reason": "car-06 与 car-09 接触。两车接触前的速度为 38.9 / 35.8 m/s，纵向中心差 5.25 米，横向中心差 0.46 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 49,
+    "car_id": "car-06",
+    "finding": "racing_incident",
+    "reason": "car-06 与 car-09 接触。两车接触前的速度为 45.7 / 43.2 m/s，纵向中心差 5.15 米，横向中心差 0.20 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 50,
+    "car_id": "car-01",
+    "finding": "racing_incident",
+    "reason": "car-01 与 car-10 接触。两车接触前的速度为 46.9 / 37.3 m/s，纵向中心差 0.57 米，横向中心差 2.20 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 51,
+    "car_id": "car-04",
+    "finding": "racing_incident",
+    "reason": "car-04 与 car-10 接触。两车接触前的速度为 27.8 / 5.7 m/s，纵向中心差 6.76 米，横向中心差 0.94 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 52,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "DeepSeek 在前车处于稳定低速时持续闭合间距，接触前约快 27 m/s，最后 0.6 秒仍无制动。MiniMax 随后严重偏航。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 53,
+    "car_id": "car-03",
+    "finding": "loss_of_control",
+    "reason": "Claude 在给油时从外侧向 GLM 的稳定线路横移超过 3 米，间距收窄至约 4 米，GLM 随后产生大幅偏航。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 54,
+    "car_id": "car-02",
+    "finding": "loss_of_control",
+    "reason": "Gemini 在已有纵向重叠时横向向 Grok 收线，且持续给油。Grok 侧移幅度明显更小并在接触后打转。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 55,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 10.77 m/s，纵向中心距离 6.11 米。首次接触前，后车沿同一轨迹持续逼近前车。前车有制动，最后 0.6 秒刹车指令峰值 8%。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 56,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-08 接触。两车接触前的速度为 69.6 / 64.6 m/s，纵向中心差 5.44 米，横向中心差 0.07 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 57,
+    "car_id": "car-02",
+    "finding": "racing_incident",
+    "reason": "car-02 与 car-11 接触。两车接触前的速度为 55.8 / 40.1 m/s，纵向中心差 1.60 米，横向中心差 2.84 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 58,
+    "car_id": "car-06",
+    "finding": "loss_of_control",
+    "reason": "Grok 从刚结束的出界继续横移向赛道中部且未制动，GLM 近乎保持固定横向位置并已制动，回线动作使其避让空间消失。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 59,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-08 接触。两车接触前的速度为 82.0 / 74.4 m/s，纵向中心差 5.60 米，横向中心差 0.00 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 60,
+    "car_id": "car-08",
+    "finding": "racing_incident",
+    "reason": "car-08 与 car-10 接触。两车接触前的速度为 41.2 / 37.5 m/s，纵向中心差 5.45 米，横向中心差 0.20 米。同时间窗另有 C-59。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 61,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-08 接触。两车接触前的速度为 62.8 / 58.7 m/s，纵向中心差 5.49 米，横向中心差 0.15 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 62,
+    "car_id": "car-08",
+    "finding": "racing_incident",
+    "reason": "car-08 与 car-10 接触。两车接触前的速度为 26.5 / 23.4 m/s，纵向中心差 5.44 米，横向中心差 0.07 米。同时间窗另有 C-61。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 63,
+    "car_id": "car-08",
+    "finding": "racing_incident",
+    "reason": "car-08 与 car-10 接触。两车接触前的速度为 11.7 / 14.2 m/s，纵向中心差 1.82 米，横向中心差 2.59 米。同时间窗另有 C-61。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 64,
+    "car_id": "car-01",
+    "finding": "loss_of_control",
+    "reason": "GPT 在以约 17 m/s 的速度差逼近时向 Qwen 转入约 2.3 米，Qwen 提前制动并基本维持横向位置。两车均在接触后失控。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 65,
+    "car_id": "car-08",
+    "finding": "racing_incident",
+    "reason": "car-08 与 car-10 接触。两车接触前的速度为 12.1 / 10.8 m/s，纵向中心差 5.18 米，横向中心差 1.30 米。同时间窗另有 C-61。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 66,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 6.93 m/s，纵向中心距离 5.80 米。首次接触前，后车沿同一轨迹持续逼近前车。前车有制动，最后 0.6 秒刹车指令峰值 11%。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。接触过程双方仍保持走线，责任记载，无额外罚时。",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 67,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-10 接触。两车接触前的速度为 48.4 / 39.7 m/s，纵向中心差 6.17 米，横向中心差 0.38 米。同时间窗另有 C-66。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 68,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-10 接触。两车接触前的速度为 29.5 / 28.0 m/s，纵向中心差 5.32 米，横向中心差 0.10 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 69,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 14.90 m/s，纵向中心距离 6.04 米。首次接触前，后车沿同一轨迹持续逼近前车。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 70,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 10.75 m/s，纵向中心距离 5.60 米。首次接触前，后车沿同一轨迹持续逼近前车。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 71,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "MiMo 压向 Seed 后部，接触前约快 13 m/s，最后 0.6 秒没有有意义的制动。距离前一次两车接触已有独立间隔。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 72,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "MiMo 开始制动时只有约 9.4 米净空，接近速度 26.9 m/s。Seed 维持线路，MiMo 仍以超过 21 m/s 的速度差追尾。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 73,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "MiMo 由后方接近 Seed，但已在整个可见窗制动或收油，没有明确的额外可用避让动作。",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 74,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "与 C-73 相隔约 2.6 秒，MiMo 尚在同一次失控回转中。本案未见独立重新加速抢回线路。",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 75,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 13.42 m/s，纵向中心距离 5.52 米。首次接触前，后车沿同一轨迹持续逼近前车。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 76,
+    "car_id": "car-07",
+    "finding": "racing_incident",
+    "reason": "car-07 与 car-09 接触。两车接触前的速度为 44.8 / 41.9 m/s，纵向中心差 5.02 米，横向中心差 0.18 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 77,
+    "car_id": "car-07",
+    "finding": "racing_incident",
+    "reason": "car-07 与 car-09 接触。两车接触前的速度为 25.5 / 19.8 m/s，纵向中心差 3.71 米，横向中心差 2.12 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 78,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 15.31 m/s，纵向中心距离 6.65 米。首次接触前，后车沿同一轨迹持续逼近前车。前车有制动，最后 0.6 秒刹车指令峰值 19%。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 79,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-11 接触。两车接触前的速度为 74.7 / 52.8 m/s，纵向中心差 5.71 米，横向中心差 0.14 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 80,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "Qwen 向低速的 MiniMax 同线闭合速度约 18 m/s，最后 0.6 秒刹车均值约 1%，追尾后自身失控。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 81,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "Qwen 位于 Gemini 后方且快约 21 m/s，在 Gemini 已经制动并接近赛道中心时仍全油门闭合纵向间距。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 82,
+    "car_id": "car-02",
+    "finding": "racing_incident",
+    "reason": "car-02 与 car-08 接触。两车接触前的速度为 41.3 / 41.2 m/s，纵向中心差 2.03 米，横向中心差 2.77 米。同时间窗另有 C-81。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 83,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-11 接触。两车接触前的速度为 72.2 / 54.0 m/s，纵向中心差 6.92 米，横向中心差 0.22 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 84,
+    "car_id": "car-02",
+    "finding": "loss_of_control",
+    "reason": "Gemini 和 Qwen 已近乎并排。Gemini 在继续给油时横移约 3.1 米，Qwen 基本维持所在车道，接触使 Qwen 旋转。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 85,
+    "car_id": "car-03",
+    "finding": "racing_incident",
+    "reason": "car-03 与 car-06 接触。两车接触前的速度为 4.6 / 10.3 m/s，纵向中心差 6.16 米，横向中心差 2.44 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 86,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "DeepSeek 与 Gemini 横向差维持约 1 米，DeepSeek 从后方以约 16 m/s 的速度差在未制动时接触前车。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 87,
+    "car_id": "car-04",
+    "finding": "racing_incident",
+    "reason": "car-04 与 car-08 接触。两车接触前的速度为 27.4 / 18.2 m/s，纵向中心差 6.67 米，横向中心差 0.87 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 88,
+    "car_id": "car-08",
+    "finding": "racing_incident",
+    "reason": "car-08 与 car-10 接触。两车接触前的速度为 22.6 / 12.9 m/s，纵向中心差 6.37 米，横向中心差 1.66 米。同时间窗另有 C-87。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 89,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-11 接触。两车接触前的速度为 59.5 / 44.0 m/s，纵向中心差 6.69 米，横向中心差 0.06 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 90,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "DeepSeek 与更慢的 Step 间距迅速缩小，在 Step 已经减速时仍持续给油，撞前速度差约 24 m/s。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 91,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 15.50 m/s，纵向中心距离 5.69 米。首次接触前，后车沿同一轨迹持续逼近前车。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 92,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-11 接触。两车接触前的速度为 53.6 / 33.7 m/s，纵向中心差 6.76 米，横向中心差 0.50 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 93,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-11 接触。两车接触前的速度为 33.4 / 28.9 m/s，纵向中心差 5.17 米，横向中心差 0.41 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 94,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 9.56 m/s，纵向中心距离 5.58 米。首次接触前，后车沿同一轨迹持续逼近前车。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 95,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-11 接触。两车接触前的速度为 76.0 / 54.6 m/s，纵向中心差 5.76 米，横向中心差 0.13 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 96,
+    "car_id": "car-04",
+    "finding": "racing_incident",
+    "reason": "car-04 与 car-08 接触。两车接触前的速度为 69.5 / 52.1 m/s，纵向中心差 7.13 米，横向中心差 1.65 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 97,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "Step 制动时保持稳定横向位置。DeepSeek 未制动，闭合速度约 18 m/s，在只余 2 米横向空隙时碰到 Step。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 98,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-11 接触。两车接触前的速度为 71.4 / 53.5 m/s，纵向中心差 6.59 米，横向中心差 0.21 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 99,
+    "car_id": "car-03",
+    "finding": "loss_of_control",
+    "reason": "Claude 向 Qwen 一侧横移约 2.3 米，持续制动距接触约 0.05 秒。Qwen 原路线稳定，接触后两车严重偏航。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 100,
+    "car_id": "car-03",
+    "finding": "racing_incident",
+    "reason": "car-03 与 car-07 接触。两车接触前的速度为 21.8 / 28.3 m/s，纵向中心差 4.99 米，横向中心差 1.98 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 101,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "DeepSeek 以约 10 m/s 的速度差追上 Seed，未及时制动且向 Seed 的线路靠拢，接触后失控。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 102,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "DeepSeek 从缓冲区向内回线，在高度偏航时占据 Gemini 正在制动避让的外侧线路。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 103,
+    "car_id": "car-03",
+    "finding": "loss_of_control",
+    "reason": "Claude 持较高接近速度向右侧方向收线约 4 米，碰到较早制动且几乎固定走线的 Qwen。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 104,
+    "car_id": "car-02",
+    "finding": "racing_incident",
+    "reason": "car-02 与 car-04 接触。两车接触前的速度为 12.0 / 15.3 m/s，纵向中心差 5.66 米，横向中心差 0.33 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 105,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "MiMo 从后方以约 18 m/s 接近 DeepSeek，制动仅约 0.15 秒后发生碰撞，DeepSeek 随后明显偏航。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 106,
+    "car_id": "car-03",
+    "finding": "racing_incident",
+    "reason": "car-03 与 car-07 接触。两车接触前的速度为 14.6 / 25.4 m/s，纵向中心差 4.50 米，横向中心差 3.71 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 107,
+    "car_id": "car-06",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 11.14 m/s，纵向中心距离 6.00 米。首次接触前，后车沿同一轨迹持续逼近前车。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 108,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-11 接触。两车接触前的速度为 48.5 / 29.6 m/s，纵向中心差 5.63 米，横向中心差 0.27 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 109,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "DeepSeek 横向移动约 4.9 米，逼近已制动的 MiMo，接触前速度差约 33 m/s，随后两车均转过 120°。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 110,
+    "car_id": "car-04",
+    "finding": "racing_incident",
+    "reason": "car-04 与 car-05 接触。两车接触前的速度为 53.4 / 63.0 m/s，纵向中心差 5.79 米，横向中心差 1.45 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 111,
+    "car_id": "car-04",
+    "finding": "racing_incident",
+    "reason": "car-04 与 car-05 接触。两车接触前的速度为 71.1 / 70.2 m/s，纵向中心差 4.12 米，横向中心差 2.12 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 112,
+    "car_id": "car-06",
+    "finding": "loss_of_control",
+    "reason": "Grok 在超过 100° 的偏航状态下横扫约 6.8 米进入 GPT 正在制动的线路，是接触的主要原因。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 113,
+    "car_id": "car-03",
+    "finding": "racing_incident",
+    "reason": "car-03 与 car-05 接触。两车接触前的速度为 44.5 / 48.0 m/s，纵向中心差 0.48 米，横向中心差 2.21 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 114,
+    "car_id": "car-07",
+    "finding": "racing_incident",
+    "reason": "car-07 与 car-08 接触。两车接触前的速度为 86.3 / 71.8 m/s，纵向中心差 5.69 米，横向中心差 0.10 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 115,
+    "car_id": "car-08",
+    "finding": "racing_incident",
+    "reason": "car-08 与 car-11 接触。两车接触前的速度为 55.4 / 41.4 m/s，纵向中心差 5.76 米，横向中心差 0.15 米。同时间窗另有 C-114。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 116,
+    "car_id": "car-06",
+    "finding": "racing_incident",
+    "reason": "car-06 与 car-07 接触。两车接触前的速度为 3.9 / 16.8 m/s，纵向中心差 2.90 米，横向中心差 1.77 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 117,
+    "car_id": "car-03",
+    "finding": "racing_incident",
+    "reason": "car-03 与 car-05 接触。两车接触前的速度为 56.5 / 47.6 m/s，纵向中心差 2.25 米，横向中心差 2.82 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 118,
+    "car_id": "car-03",
+    "finding": "loss_of_control",
+    "reason": "Claude 从赛道外向内横移近 7 米并穿进速度约 69 m/s 的 DeepSeek 路径。DeepSeek 与车道中心的距离变化明显更小。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 119,
+    "car_id": "car-07",
+    "finding": "racing_incident",
+    "reason": "car-07 与 car-10 接触。两车接触前的速度为 22.0 / 7.7 m/s，纵向中心差 5.96 米，横向中心差 0.19 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 120,
+    "car_id": "car-07",
+    "finding": "racing_incident",
+    "reason": "car-07 与 car-10 接触。两车接触前的速度为 33.6 / 26.9 m/s，纵向中心差 5.31 米，横向中心差 1.05 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 121,
+    "car_id": "car-02",
+    "finding": "racing_incident",
+    "reason": "car-02 与 car-09 接触。两车接触前的速度为 44.0 / 42.6 m/s，纵向中心差 1.65 米，横向中心差 2.74 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 122,
+    "car_id": "car-01",
+    "finding": "racing_incident",
+    "reason": "car-01 与 car-02 接触。两车接触前的速度为 21.1 / 19.7 m/s，纵向中心差 1.10 米，横向中心差 2.06 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 123,
+    "car_id": "car-07",
+    "finding": "racing_incident",
+    "reason": "car-07 与 car-10 接触。两车接触前的速度为 69.8 / 69.5 m/s，纵向中心差 4.82 米，横向中心差 0.08 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 124,
+    "car_id": "car-03",
+    "finding": "racing_incident",
+    "reason": "car-03 与 car-05 接触。两车接触前的速度为 56.9 / 47.3 m/s，纵向中心差 4.47 米，横向中心差 3.12 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 125,
+    "car_id": "car-01",
+    "finding": "racing_incident",
+    "reason": "car-01 与 car-02 接触。两车接触前的速度为 33.7 / 27.1 m/s，纵向中心差 5.21 米，横向中心差 0.04 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 126,
+    "car_id": "car-01",
+    "finding": "racing_incident",
+    "reason": "car-01 与 car-10 接触。两车接触前的速度为 0.0 / 15.8 m/s，纵向中心差 4.67 米，横向中心差 3.71 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 127,
+    "car_id": "car-01",
+    "finding": "racing_incident",
+    "reason": "car-01 与 car-02 接触。两车接触前的速度为 10.8 / 6.8 m/s，纵向中心差 4.17 米，横向中心差 2.30 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 128,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 5.37 m/s，纵向中心距离 5.09 米。首次接触前，后车沿同一轨迹持续逼近前车。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。接触过程双方仍保持走线，责任记载，无额外罚时。",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 129,
+    "car_id": "car-06",
+    "finding": "loss_of_control",
+    "reason": "Grok 在 MiniMax 后方同线，以约 14.5 m/s 的速度差全油门闭合间距；持续接触按本次首次追尾计。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 130,
+    "car_id": "car-02",
+    "finding": "racing_incident",
+    "reason": "car-02 与 car-06 接触。两车接触前的速度为 68.8 / 70.6 m/s，纵向中心差 2.76 米，横向中心差 2.12 米。同时间窗另有 C-129。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 131,
+    "car_id": "car-06",
+    "finding": "racing_incident",
+    "reason": "car-06 与 car-10 接触。两车接触前的速度为 60.8 / 54.7 m/s，纵向中心差 5.14 米，横向中心差 0.13 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 132,
+    "car_id": "car-02",
+    "finding": "loss_of_control",
+    "reason": "Gemini 在碰前已大角度打转，接触时 Grok 同时涉及 C-134，未见独立危险回线动作。",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 133,
+    "car_id": "car-07",
+    "finding": "racing_incident",
+    "reason": "car-07 与 car-09 接触。两车接触前的速度为 54.7 / 46.8 m/s，纵向中心差 5.20 米，横向中心差 0.27 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 134,
+    "car_id": "car-06",
+    "finding": "racing_incident",
+    "reason": "car-06 与 car-10 接触。两车接触前的速度为 22.7 / 14.6 m/s，纵向中心差 6.57 米，横向中心差 0.46 米。同时间窗另有 C-132。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 135,
+    "car_id": "car-07",
+    "finding": "racing_incident",
+    "reason": "car-07 与 car-09 接触。两车接触前的速度为 57.1 / 55.0 m/s，纵向中心差 5.05 米，横向中心差 0.12 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 136,
+    "car_id": "car-07",
+    "finding": "racing_incident",
+    "reason": "car-07 与 car-09 接触。两车接触前的速度为 21.5 / 21.1 m/s，纵向中心差 3.74 米，横向中心差 2.02 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 137,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 12.61 m/s，纵向中心距离 5.72 米。首次接触前，后车沿同一轨迹持续逼近前车。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 138,
+    "car_id": "car-02",
+    "finding": "racing_incident",
+    "reason": "car-02 与 car-06 接触。两车接触前的速度为 58.0 / 54.1 m/s，纵向中心差 1.40 米，横向中心差 2.87 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 139,
+    "car_id": "car-04",
+    "finding": "racing_incident",
+    "reason": "car-04 与 car-10 接触。两车接触前的速度为 36.0 / 10.5 m/s，纵向中心差 3.53 米，横向中心差 2.03 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 140,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "MiMo 在同线追近 MiniMax 时保持约 97% 油门。接触前纵向间距约 6 米、横向差不足 1 米，速度差约 12 m/s。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 141,
+    "car_id": "car-04",
+    "finding": "racing_incident",
+    "reason": "car-04 与 car-10 接触。两车接触前的速度为 33.2 / 12.0 m/s，纵向中心差 1.95 米，横向中心差 2.49 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 142,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "MiMo 在制动并稳定收线时，DeepSeek 未制动并以约 30 m/s 速度差闭合，接触导致前车继续减速。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 143,
+    "car_id": "car-06",
+    "finding": "loss_of_control",
+    "reason": "Grok 先已接近反向旋转，横移进入 Step 的相邻线路。在这次高速擦碰中，现有时序不足以认定单方主责并罚时。",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 144,
+    "car_id": "car-02",
+    "finding": "racing_incident",
+    "reason": "car-02 与 car-11 接触。两车接触前的速度为 63.7 / 55.5 m/s，纵向中心差 1.42 米，横向中心差 2.45 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 145,
+    "car_id": "car-03",
+    "finding": "racing_incident",
+    "reason": "car-03 与 car-11 接触。两车接触前的速度为 24.7 / 9.9 m/s，纵向中心差 3.44 米，横向中心差 4.58 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 146,
+    "car_id": "car-08",
+    "finding": "racing_incident",
+    "reason": "car-08 与 car-10 接触。两车接触前的速度为 39.1 / 30.4 m/s，纵向中心差 6.16 米，横向中心差 0.63 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 147,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "DeepSeek 在前车已制动时仍给油，接触前约快 25 m/s，其线路同时向 Seed 收窄。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 148,
+    "car_id": "car-02",
+    "finding": "loss_of_control",
+    "reason": "Gemini 与 Qwen 已纵向重叠，Gemini 给油向其方向横移超过 4 米，接触后 Qwen 旋转。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 149,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 12.08 m/s，纵向中心距离 5.74 米。首次接触前，后车沿同一轨迹持续逼近前车。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 150,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-11 接触。两车接触前的速度为 80.1 / 75.1 m/s，纵向中心差 5.21 米，横向中心差 0.01 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 151,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-11 接触。两车接触前的速度为 44.6 / 30.8 m/s，纵向中心差 6.77 米，横向中心差 0.39 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 152,
+    "car_id": "car-02",
+    "finding": "racing_incident",
+    "reason": "car-02 与 car-06 接触。两车接触前的速度为 58.4 / 55.3 m/s，纵向中心差 0.33 米，横向中心差 2.37 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 153,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-11 接触。两车接触前的速度为 35.6 / 27.6 m/s，纵向中心差 5.64 米，横向中心差 1.17 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 154,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-11 接触。两车接触前的速度为 80.1 / 76.0 m/s，纵向中心差 5.57 米，横向中心差 0.01 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 155,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 27.87 m/s，纵向中心距离 6.76 米。首次接触前，后车沿同一轨迹持续逼近前车。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 156,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-11 接触。两车接触前的速度为 52.3 / 33.4 m/s，纵向中心差 6.33 米，横向中心差 0.43 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 157,
+    "car_id": "car-03",
+    "finding": "loss_of_control",
+    "reason": "Claude 在快速逼近 Grok 时横移约 2.7 米，制动起点距接触约 0.47 秒，最终速度差约 22 m/s，双方失控。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 158,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-11 接触。两车接触前的速度为 77.2 / 58.2 m/s，纵向中心差 7.62 米，横向中心差 0.12 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 159,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "MiMo 在失控后横向回转触碰路线稳定的 Step，入段速度低，未查到独立危险回线动作。",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 160,
+    "car_id": "car-01",
+    "finding": "racing_incident",
+    "reason": "car-01 与 car-06 接触。两车接触前的速度为 83.2 / 7.0 m/s，纵向中心差 13.15 米，横向中心差 4.03 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 161,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-11 接触。两车接触前的速度为 29.8 / 21.0 m/s，纵向中心差 6.14 米，横向中心差 0.46 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 162,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-11 接触。两车接触前的速度为 79.2 / 69.2 m/s，纵向中心差 5.52 米，横向中心差 0.01 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 163,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-11 接触。两车接触前的速度为 53.4 / 33.7 m/s，纵向中心差 6.48 米，横向中心差 0.49 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 164,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-11 接触。两车接触前的速度为 38.0 / 29.6 m/s，纵向中心差 3.63 米，横向中心差 1.19 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 165,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "MiMo 以约 19 m/s 差速闭合走线稳定的 Seed，持续制动开始不足 0.7 秒，碰撞持续超过 2 秒。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 166,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 9.07 m/s，纵向中心距离 6.07 米。首次接触前，后车沿同一轨迹持续逼近前车。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 167,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "MiniMax 已制动。DeepSeek 仍以较高油门沿相近线路逼近，接触前约快 28 m/s，两车均严重偏航。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 168,
+    "car_id": "car-02",
+    "finding": "racing_incident",
+    "reason": "car-02 与 car-08 接触。两车接触前的速度为 53.7 / 51.0 m/s，纵向中心差 4.96 米，横向中心差 1.30 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 169,
+    "car_id": "car-04",
+    "finding": "racing_incident",
+    "reason": "car-04 与 car-10 接触。两车接触前的速度为 72.4 / 64.4 m/s，纵向中心差 4.14 米，横向中心差 2.08 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 170,
+    "car_id": "car-03",
+    "finding": "loss_of_control",
+    "reason": "Claude 在较晚开始制动后仍快速闭合，并向已经制动的 Step 内收近 4 米，接触时仍约快 17 m/s。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 171,
+    "car_id": "car-07",
+    "finding": "racing_incident",
+    "reason": "car-07 与 car-11 接触。两车接触前的速度为 45.6 / 35.5 m/s，纵向中心差 5.55 米，横向中心差 1.18 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 172,
+    "car_id": "car-06",
+    "finding": "racing_incident",
+    "reason": "car-06 与 car-10 接触。两车接触前的速度为 17.8 / 8.3 m/s，纵向中心差 7.49 米，横向中心差 1.57 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 173,
+    "car_id": "car-04",
+    "finding": "loss_of_control",
+    "reason": "DeepSeek 从 Qwen 后方接近，收线时未制动且仍快约 11 m/s，进入 Qwen 后侧空间，Qwen 随后大幅偏航。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 174,
+    "car_id": "car-02",
+    "finding": "loss_of_control",
+    "reason": "Gemini 接触前已大幅偏航，MiMo 已制动。认定由既有失控引起，未见独立加罚动作。",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 175,
+    "car_id": "car-02",
+    "finding": "racing_incident",
+    "reason": "car-02 与 car-08 接触。两车接触前的速度为 59.9 / 59.4 m/s，纵向中心差 0.88 米，横向中心差 3.35 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 176,
+    "car_id": "car-06",
+    "finding": "racing_incident",
+    "reason": "car-06 与 car-11 接触。两车接触前的速度为 33.0 / 24.4 m/s，纵向中心差 5.54 米，横向中心差 1.87 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 177,
+    "car_id": "car-03",
+    "finding": "loss_of_control",
+    "reason": "Claude 在接近 MiniMax 时收线，构成轻微挤压，接触仅一瞬，两车保持行驶。无时间处罚。",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 178,
+    "car_id": "car-06",
+    "finding": "racing_incident",
+    "reason": "car-06 与 car-11 接触。两车接触前的速度为 81.4 / 76.4 m/s，纵向中心差 5.32 米，横向中心差 0.10 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 179,
+    "car_id": "car-06",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 11.37 m/s，纵向中心距离 6.33 米。首次接触前，后车沿同一轨迹持续逼近前车。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 180,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "Step 低速但稳定地在可见位置。MiMo 只在接触前约 0.57 秒开始制动，撞前仍快约 23 m/s。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 181,
+    "car_id": "car-06",
+    "finding": "racing_incident",
+    "reason": "car-06 与 car-11 接触。两车接触前的速度为 57.5 / 50.6 m/s，纵向中心差 5.83 米，横向中心差 0.04 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 182,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "此时与先前接触已经隔开约 10 秒且重新形成超过 20 米距离。MiMo 继续给油同线追上约 5 m/s 的 Step。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 183,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-08 接触。两车接触前的速度为 34.4 / 30.2 m/s，纵向中心差 5.44 米，横向中心差 0.86 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 184,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-08 接触。两车接触前的速度为 54.0 / 53.6 m/s，纵向中心差 4.84 米，横向中心差 0.21 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 185,
+    "car_id": "car-03",
+    "finding": "racing_incident",
+    "reason": "car-03 与 car-06 接触。两车接触前的速度为 53.4 / 33.8 m/s，纵向中心差 4.50 米，横向中心差 3.33 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 186,
+    "car_id": "car-08",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 16.96 m/s，纵向中心距离 5.78 米。首次接触前，后车沿同一轨迹持续逼近前车。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 187,
+    "car_id": "car-08",
+    "finding": "racing_incident",
+    "reason": "car-08 与 car-10 接触。两车接触前的速度为 34.2 / 21.4 m/s，纵向中心差 2.44 米，横向中心差 3.32 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 188,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 9.47 m/s，纵向中心距离 6.17 米。首次接触前，后车沿同一轨迹持续逼近前车。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 189,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 12.90 m/s，纵向中心距离 6.17 米。首次接触前，后车沿同一轨迹持续逼近前车。接触前约 1.22 秒，后车出现持续制动，当时净车距约 14.7 米，相对减速不足以消除速度差。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 190,
+    "car_id": "car-04",
+    "finding": "racing_incident",
+    "reason": "car-04 与 car-05 接触。两车接触前的速度为 70.5 / 73.4 m/s，纵向中心差 4.00 米，横向中心差 2.04 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 191,
+    "car_id": "car-04",
+    "finding": "racing_incident",
+    "reason": "car-04 与 car-05 接触。两车接触前的速度为 55.5 / 43.6 m/s，纵向中心差 5.68 米，横向中心差 1.12 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 192,
+    "car_id": "car-08",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 20.59 m/s，纵向中心距离 7.18 米。首次接触前，后车沿同一轨迹持续逼近前车。接触前约 0.53 秒，后车出现持续制动，当时净车距约 11.6 米，相对减速不足以消除速度差。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 193,
+    "car_id": "car-08",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 6.58 m/s，纵向中心距离 5.57 米。首次接触前，后车沿同一轨迹持续逼近前车。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。接触过程双方仍保持走线，责任记载，无额外罚时。",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 194,
+    "car_id": "car-05",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 13.57 m/s，纵向中心距离 5.71 米。首次接触前，后车沿同一轨迹持续逼近前车。接触前约 0.58 秒，后车已在持续制动，当时净车距约 9.9 米，相对减速不足以消除速度差。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 195,
+    "car_id": "car-06",
+    "finding": "loss_of_control",
+    "reason": "Grok 从外侧跑道回到行车区域时横移超过 5 米且严重偏航，进入已制动的 GLM 路径，双方失控。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 196,
+    "car_id": "car-05",
+    "finding": "racing_incident",
+    "reason": "car-05 与 car-11 接触。两车接触前的速度为 68.3 / 48.0 m/s，纵向中心差 7.26 米，横向中心差 0.08 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 197,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 17.35 m/s，纵向中心距离 6.67 米。首次接触前，后车沿同一轨迹持续逼近前车。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 198,
+    "car_id": "car-06",
+    "finding": "loss_of_control",
+    "reason": "Grok 触碰 Step 前已经偏航超过 100°，处在横滑中，油门很低。没有证据显示是独立的危险回线动作。",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 199,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "Qwen 与 MiniMax 横向均接近固定，Qwen 在约 34 米外开始明显逼近，碰撞前仍快约 32 m/s。C-200 属于同一失控过程。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 200,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "Qwen 与 Seed 均尚在 C-199 之后的失控中，接触属于同一事故。",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 201,
+    "car_id": "car-07",
+    "finding": "loss_of_control",
+    "reason": "Qwen 和 Seed 基本完全同线，Seed 已制动，Qwen 保持全油门，以约 20 m/s 的接近速度撞到车尾。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 202,
+    "car_id": "car-06",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 12.30 m/s，纵向中心距离 5.49 米。首次接触前，后车沿同一轨迹持续逼近前车。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  },
+  {
+    "incident_id": 203,
+    "car_id": "car-06",
+    "finding": "loss_of_control",
+    "reason": "距 C-202 结束不到两秒，Grok 与 MiniMax 仍贴近至约一个车身。由 C-202 覆盖，不重复加罚。",
+    "penalty_seconds": 0
+  },
+  {
+    "incident_id": 204,
+    "car_id": "car-06",
+    "finding": "racing_incident",
+    "reason": "car-06 与 car-10 接触。两车接触前的速度为 20.6 / 14.7 m/s，纵向中心差 6.83 米，横向中心差 0.38 米。位置、路线和指令证据不足以确认一次应单独处罚的主要责任，无进一步行动。"
+  },
+  {
+    "incident_id": 205,
+    "car_id": "car-06",
+    "finding": "loss_of_control",
+    "reason": "同线追尾。接触前接近速度 15.41 m/s，纵向中心距离 7.14 米。首次接触前，后车沿同一轨迹持续逼近前车。前车有制动，最后 0.6 秒刹车指令峰值 8%。后车接触前持续给油，且无持续制动。已归责，处罚待裁判确认。",
+    "penalty_seconds": 5
+  }
+]

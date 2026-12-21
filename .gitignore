@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+**/__pycache__/
+*.dll
+*.pdb
+*.pyc
+*.zip
+/.venv/
+/runs/
+/records/
+/race-results/
+/.env

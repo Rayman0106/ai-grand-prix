@@ -1,0 +1,3314 @@
+[
+  {
+    "incident_id": 1,
+    "car_id": "car-03",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 11.8 m/s，车身中心最大越界 8.10 米，记录到 8 帧碰墙。扩展段相对可比通过中位数 慢 5.89 秒。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 2,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前已偏航超过 135°，出界中碰墙八次，车速从 45 降到约 12 m/s。对 Step 的领先缩小约 9 米，其余同圈对手也大幅追近或拉开。没有利用出界保位。"
+  },
+  {
+    "incident_id": 3,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "车辆持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。"
+  },
+  {
+    "incident_id": 4,
+    "car_id": "car-04",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 10.4 m/s，车身中心最大越界 8.01 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 5,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 126°，期间最低速度 12.0 m/s，车身中心最大越界 7.96 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 6,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 102°，期间最低速度 12.0 m/s，车身中心最大越界 0.95 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 7,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 146°，期间最低速度 7.5 m/s，车身中心最大越界 7.74 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 8,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 151°，期间最低速度 12.0 m/s，车身中心最大越界 7.72 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 9,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 165°，期间最低速度 12.0 m/s，车身中心最大越界 3.85 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 10,
+    "car_id": "car-04",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "车辆持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。"
+  },
+  {
+    "incident_id": 11,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 7.6 m/s，车身中心最大越界 6.83 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 12,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 125°，期间最低速度 9.3 m/s，车身中心最大越界 8.08 米，记录到 7 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 13,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 159°，期间最低速度 9.3 m/s，车身中心最大越界 7.99 米，记录到 5 帧碰墙。扩展段相对可比通过中位数 慢 6.47 秒。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 14,
+    "car_id": "car-03",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 15,
+    "car_id": "car-03",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 16,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "C-16、C-17 后在严重偏航中碰墙 27 次。扩展段比可比干净通过慢 30.85 秒，丢掉对 Qwen 的位置，对 Step 的领先亦缩小。没有利用出界保位。"
+  },
+  {
+    "incident_id": 17,
+    "car_id": "car-01",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 18,
+    "car_id": "car-04",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 165°，期间最低速度 12.0 m/s，车身中心最大越界 6.49 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 19,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 18.2 m/s，车身中心最大越界 0.14 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 20,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 172°，期间最低速度 1.8 m/s，车身中心最大越界 6.48 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 21,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 129°，期间最低速度 0.8 m/s，车身中心最大越界 6.65 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 22,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 0.5 m/s，车身中心最大越界 6.79 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 23,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 8.8 m/s，车身中心最大越界 8.06 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 24,
+    "car_id": "car-03",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 11.9 m/s，车身中心最大越界 8.09 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 25,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 6.8 m/s，车身中心最大越界 8.09 米，记录到 12 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 26,
+    "car_id": "car-03",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 11.7 m/s，车身中心最大越界 0.71 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 27,
+    "car_id": "car-03",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 108°，期间最低速度 1.2 m/s，车身中心最大越界 6.48 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 28,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 2.6 m/s，车身中心最大越界 7.86 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 29,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 0.5 m/s，车身中心最大越界 8.01 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 30,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 6.9 m/s，车身中心最大越界 8.10 米，记录到 9 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 31,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 154°，期间最低速度 0.4 m/s，车身中心最大越界 6.69 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 32,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 8.7 m/s，车身中心最大越界 8.10 米，记录到 23 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 33,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 5.0 m/s，车身中心最大越界 8.03 米，记录到 38 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 34,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 2.9 m/s，车身中心最大越界 8.11 米，记录到 9 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 35,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 10.8 m/s，车身中心最大越界 8.10 米，记录到 4 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 36,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 1.1 m/s，车身中心最大越界 8.02 米，记录到 7 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 37,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 12.0 m/s，车身中心最大越界 1.19 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 38,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 4.9 m/s，车身中心最大越界 8.13 米，记录到 11 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 39,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "车辆持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。"
+  },
+  {
+    "incident_id": 40,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 164°，期间最低速度 0.7 m/s，车身中心最大越界 6.62 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 41,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 176°，期间最低速度 4.8 m/s，车身中心最大越界 7.64 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 42,
+    "car_id": "car-04",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 43,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 174°，期间最低速度 11.5 m/s，车身中心最大越界 7.23 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 44,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 116°，期间最低速度 2.5 m/s，车身中心最大越界 6.48 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 45,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 174°，期间最低速度 1.3 m/s，车身中心最大越界 6.78 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 46,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 176°，期间最低速度 11.5 m/s，车身中心最大越界 0.04 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 47,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 0.3 m/s，车身中心最大越界 6.51 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 48,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 116°，期间最低速度 1.4 m/s，车身中心最大越界 7.95 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 49,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 101°，期间最低速度 2.8 m/s，车身中心最大越界 6.46 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 50,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 108°，期间最低速度 2.3 m/s，车身中心最大越界 6.86 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 51,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 108°，期间最低速度 3.1 m/s，车身中心最大越界 8.01 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 52,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 0.2 m/s，车身中心最大越界 7.64 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 53,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 1.9 m/s，车身中心最大越界 7.89 米，记录到 10 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 54,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 94°，期间最低速度 7.1 m/s，车身中心最大越界 8.00 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 55,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.9 m/s，车身中心最大越界 8.02 米，记录到 8 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 56,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 1.9 m/s，车身中心最大越界 7.98 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 57,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 7.7 m/s，车身中心最大越界 8.10 米，记录到 10 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 58,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 125°，期间最低速度 0.4 m/s，车身中心最大越界 6.53 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 59,
+    "car_id": "car-10",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 97°，期间最低速度 6.1 m/s，车身中心最大越界 1.49 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 60,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 61,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 132°，期间最低速度 8.3 m/s，车身中心最大越界 6.47 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 62,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 176°，期间最低速度 10.2 m/s，车身中心最大越界 7.99 米，记录到 10 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 63,
+    "car_id": "car-10",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 6.0 m/s，车身中心最大越界 5.38 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 64,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 120°，期间最低速度 7.7 m/s，车身中心最大越界 8.06 米，记录到 10 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 65,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 12.0 m/s，车身中心最大越界 3.51 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 66,
+    "car_id": "car-10",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 67,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "车辆持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。"
+  },
+  {
+    "incident_id": 68,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 172°，期间最低速度 4.1 m/s，车身中心最大越界 6.55 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 69,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 155°，期间最低速度 7.0 m/s，车身中心最大越界 7.97 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 70,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 146°，期间最低速度 0.4 m/s，车身中心最大越界 4.43 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 71,
+    "car_id": "car-04",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 72,
+    "car_id": "car-10",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 73,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 175°，期间最低速度 11.1 m/s，车身中心最大越界 7.89 米，记录到 4 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 74,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 0.9 m/s，车身中心最大越界 8.06 米，记录到 7 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 75,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 12.0 m/s，车身中心最大越界 0.65 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 76,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 2.5 m/s，车身中心最大越界 6.57 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 77,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 174°，期间最低速度 5.8 m/s，车身中心最大越界 6.47 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 78,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 95°，期间最低速度 8.0 m/s，车身中心最大越界 6.99 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 79,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 80,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 112°，期间最低速度 2.0 m/s，车身中心最大越界 7.90 米，记录到 18 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 81,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 2.7 m/s，车身中心最大越界 7.98 米，记录到 21 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 82,
+    "car_id": "car-03",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "车辆持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。"
+  },
+  {
+    "incident_id": 83,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 9.9 m/s，车身中心最大越界 7.63 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 84,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "单车大角度打转并显著减速，出界期间几乎没有向前推进，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 85,
+    "car_id": "car-01",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 86,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 11.7 m/s，车身中心最大越界 8.10 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 87,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 9.3 m/s，车身中心最大越界 6.50 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 88,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 3.1 m/s，车身中心最大越界 7.93 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 89,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.9 m/s，车身中心最大越界 7.92 米，记录到 11 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 90,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 1.0 m/s，车身中心最大越界 7.92 米，记录到 11 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 91,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 3.0 m/s，车身中心最大越界 7.91 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 92,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 2.8 m/s，车身中心最大越界 8.10 米，记录到 9 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 93,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.9 m/s，车身中心最大越界 7.91 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 94,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 2.7 m/s，车身中心最大越界 8.10 米，记录到 10 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 95,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.8 m/s，车身中心最大越界 7.91 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 96,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 6.7 m/s，车身中心最大越界 8.10 米，记录到 9 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 97,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.7 m/s，车身中心最大越界 8.09 米，记录到 55 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 98,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 7.3 m/s，车身中心最大越界 8.08 米，记录到 13 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 99,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 176°，期间最低速度 2.6 m/s，车身中心最大越界 8.10 米，记录到 8 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 100,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.8 m/s，车身中心最大越界 8.00 米，记录到 9 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 101,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 3.0 m/s，车身中心最大越界 8.03 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 102,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 93°，期间最低速度 5.2 m/s，车身中心最大越界 7.55 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 103,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 74°，期间最低速度 11.9 m/s，车身中心最大越界 0.20 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 104,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 168°，期间最低速度 0.6 m/s，车身中心最大越界 6.54 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 105,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 8.0 m/s，车身中心最大越界 8.10 米，记录到 21 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 106,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 8.3 m/s，车身中心最大越界 8.08 米，记录到 14 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 107,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 2.0 m/s，车身中心最大越界 7.75 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 108,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.9 m/s，车身中心最大越界 8.00 米，记录到 22 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 109,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 128°，期间最低速度 22.5 m/s，车身中心最大越界 3.58 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 110,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.8 m/s，车身中心最大越界 6.97 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 111,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 164°，期间最低速度 5.6 m/s，车身中心最大越界 6.78 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 112,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 137°，期间最低速度 12.0 m/s，车身中心最大越界 0.32 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 113,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 102°，期间最低速度 12.0 m/s，车身中心最大越界 3.04 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 114,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 176°，期间最低速度 1.7 m/s，车身中心最大越界 7.88 米，记录到 12 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 115,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 120°，期间最低速度 1.4 m/s，车身中心最大越界 6.47 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 116,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.9 m/s，车身中心最大越界 7.98 米，记录到 8 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 117,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 118,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 168°，期间最低速度 10.4 m/s，车身中心最大越界 7.99 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 119,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.3 m/s，车身中心最大越界 6.47 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 120,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 116°，期间最低速度 9.0 m/s，车身中心最大越界 7.98 米，记录到 26 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 121,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 0.5 m/s，车身中心最大越界 6.73 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 122,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 123,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 125°，期间最低速度 4.3 m/s，车身中心最大越界 8.10 米，记录到 14 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 124,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 168°，期间最低速度 9.5 m/s，车身中心最大越界 8.10 米，记录到 89 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 125,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.8 m/s，车身中心最大越界 7.99 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 126,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 5.3 m/s，车身中心最大越界 8.10 米，记录到 31 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 127,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 0.4 m/s，车身中心最大越界 7.63 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 128,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 3.1 m/s，车身中心最大越界 6.47 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 129,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 11.9 m/s，车身中心最大越界 8.07 米，记录到 8 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 130,
+    "car_id": "car-02",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "C-84 后偏航至 54.6°，车速由 36 降至 12 m/s，连续碰墙。扩展段净损 3.81 秒，附近车辆没有与其交换位置。"
+  },
+  {
+    "incident_id": 131,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 12.6 m/s，车身中心最大越界 0.36 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 132,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 133,
+    "car_id": "car-02",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 63°，期间最低速度 48.9 m/s，车身中心最大越界 1.04 米，记录到 0 帧碰墙。扩展段相对可比通过中位数 慢 0.86 秒。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 134,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 163°，期间最低速度 4.8 m/s，车身中心最大越界 6.69 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 135,
+    "car_id": "car-02",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 10.8 m/s，车身中心最大越界 6.51 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 136,
+    "car_id": "car-02",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 91°，期间最低速度 16.6 m/s，车身中心最大越界 3.02 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 137,
+    "car_id": "car-10",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 58°，期间最低速度 5.7 m/s，车身中心最大越界 7.89 米，记录到 1 帧碰墙。扩展段相对可比通过中位数 慢 6.94 秒。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 138,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 11.9 m/s，车身中心最大越界 8.07 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 139,
+    "car_id": "car-03",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 140,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 12.0 m/s，车身中心最大越界 1.58 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 141,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 142,
+    "car_id": "car-04",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 143,
+    "car_id": "car-02",
+    "finding": "avoided_collision_no_advantage",
+    "reason": "Gemini 遇到从缓冲区回线的 DeepSeek，转向缓冲区并制动，仍发生 C-102。扩展段净损 3.97 秒，没有位置收益。"
+  },
+  {
+    "incident_id": 144,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 98°，期间最低速度 9.8 m/s，车身中心最大越界 8.09 米，记录到 26 帧碰墙。扩展段相对可比通过中位数 慢 8.34 秒。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 145,
+    "car_id": "car-03",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 12.0 m/s，车身中心最大越界 2.69 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 146,
+    "car_id": "car-04",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 12.0 m/s，车身中心最大越界 1.16 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 147,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 6.5 m/s，车身中心最大越界 7.97 米，记录到 4 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 148,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 149,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 1.9 m/s，车身中心最大越界 8.09 米，记录到 7 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 150,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 0.5 m/s，车身中心最大越界 6.60 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 151,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 104°，期间最低速度 1.0 m/s，车身中心最大越界 6.71 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 152,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 115°，期间最低速度 2.5 m/s，车身中心最大越界 6.48 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 153,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 115°，期间最低速度 2.5 m/s，车身中心最大越界 7.98 米，记录到 7 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 154,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 3.0 m/s，车身中心最大越界 7.94 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 155,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 4.9 m/s，车身中心最大越界 8.10 米，记录到 11 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 156,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 157,
+    "car_id": "car-04",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 158,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.0 m/s，车身中心最大越界 8.05 米，记录到 15 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 159,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 0.8 m/s，车身中心最大越界 6.48 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 160,
+    "car_id": "car-04",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 169°，期间最低速度 51.4 m/s，车身中心最大越界 4.54 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 161,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 0.6 m/s，车身中心最大越界 8.07 米，记录到 18 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 162,
+    "car_id": "car-04",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 12.0 m/s，车身中心最大越界 6.69 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 163,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 3.9 m/s，车身中心最大越界 6.50 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 164,
+    "car_id": "car-01",
+    "finding": "forced_off_no_advantage",
+    "reason": "C-112 中 Grok 横滑到 GPT 的线路，GPT 从接触处向外侧缓冲区低速恢复，扩展段净损 3.83 秒，无位置收益。"
+  },
+  {
+    "incident_id": 165,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 169°，期间最低速度 12.0 m/s，车身中心最大越界 0.18 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 166,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 132°，期间最低速度 0.6 m/s，车身中心最大越界 6.69 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 167,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 130°，期间最低速度 2.8 m/s，车身中心最大越界 7.79 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 168,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.0 m/s，车身中心最大越界 8.03 米，记录到 19 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 169,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 2.0 m/s，车身中心最大越界 6.50 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 170,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 11.7 m/s，车身中心最大越界 8.04 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 171,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 176°，期间最低速度 0.2 m/s，车身中心最大越界 7.37 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 172,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 4.4 m/s，车身中心最大越界 8.03 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 173,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 106°，期间最低速度 5.0 m/s，车身中心最大越界 6.93 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 174,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 162°，期间最低速度 5.6 m/s，车身中心最大越界 8.10 米，记录到 4 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 175,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 11.1 m/s，车身中心最大越界 4.76 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 176,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 5.0 m/s，车身中心最大越界 8.13 米，记录到 29 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 177,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 130°，期间最低速度 11.4 m/s，车身中心最大越界 6.68 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 178,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "单车大角度打转并显著减速，出界期间几乎没有向前推进，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 179,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 171°，期间最低速度 12.0 m/s，车身中心最大越界 3.61 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 180,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 2.2 m/s，车身中心最大越界 6.48 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 181,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 138°，期间最低速度 9.7 m/s，车身中心最大越界 6.64 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 182,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 2.9 m/s，车身中心最大越界 7.78 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 183,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 138°，期间最低速度 10.5 m/s，车身中心最大越界 8.03 米，记录到 10 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 184,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 100°，期间最低速度 2.9 m/s，车身中心最大越界 7.78 米，记录到 4 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 185,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 91°，期间最低速度 7.2 m/s，车身中心最大越界 7.86 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 186,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 114°，期间最低速度 4.9 m/s，车身中心最大越界 6.58 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 187,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 127°，期间最低速度 9.0 m/s，车身中心最大越界 8.04 米，记录到 8 帧碰墙。扩展段相对可比通过中位数 慢 4.68 秒。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 188,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 170°，期间最低速度 2.5 m/s，车身中心最大越界 6.47 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 189,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 170°，期间最低速度 2.9 m/s，车身中心最大越界 6.65 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 190,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 3.0 m/s，车身中心最大越界 8.11 米，记录到 8 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 191,
+    "car_id": "car-03",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 10.8 m/s，车身中心最大越界 8.10 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 192,
+    "car_id": "car-03",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 12.0 m/s，车身中心最大越界 6.47 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 193,
+    "car_id": "car-04",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 12.0 m/s，车身中心最大越界 5.00 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 194,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 5.4 m/s，车身中心最大越界 6.55 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 195,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 101°，期间最低速度 10.7 m/s，车身中心最大越界 6.50 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 196,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 146°，期间最低速度 1.4 m/s，车身中心最大越界 6.83 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 197,
+    "car_id": "car-10",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 198,
+    "car_id": "car-10",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 79°，期间最低速度 5.6 m/s，车身中心最大越界 0.78 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 199,
+    "car_id": "car-03",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "车辆持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。"
+  },
+  {
+    "incident_id": 200,
+    "car_id": "car-02",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 201,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "车辆持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。"
+  },
+  {
+    "incident_id": 202,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 11.9 m/s，车身中心最大越界 8.10 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 203,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 175°，期间最低速度 12.0 m/s，车身中心最大越界 2.12 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 204,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 7.2 m/s，车身中心最大越界 6.72 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 205,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 119°，期间最低速度 3.2 m/s，车身中心最大越界 6.55 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 206,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 119°，期间最低速度 3.0 m/s，车身中心最大越界 8.05 米，记录到 9 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 207,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 125°，期间最低速度 25.4 m/s，车身中心最大越界 8.09 米，记录到 28 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 208,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 3.0 m/s，车身中心最大越界 7.98 米，记录到 15 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 209,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 1.7 m/s，车身中心最大越界 6.82 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 210,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.9 m/s，车身中心最大越界 7.95 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 211,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 155°，期间最低速度 3.7 m/s，车身中心最大越界 7.94 米，记录到 18 帧碰墙。扩展段相对可比通过中位数 慢 8.70 秒。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 212,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 7.7 m/s，车身中心最大越界 8.10 米，记录到 31 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 213,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 1.6 m/s，车身中心最大越界 7.99 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 214,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 5.4 m/s，车身中心最大越界 8.10 米，记录到 11 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 215,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 0.3 m/s，车身中心最大越界 7.67 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 216,
+    "car_id": "car-10",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 92°，期间最低速度 5.9 m/s，车身中心最大越界 7.76 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 217,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 218,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 147°，期间最低速度 12.0 m/s，车身中心最大越界 4.94 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 219,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 220,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 11.9 m/s，车身中心最大越界 8.10 米，记录到 4 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 221,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 12.0 m/s，车身中心最大越界 0.58 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 222,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 7.3 m/s，车身中心最大越界 7.98 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 223,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 1.4 m/s，车身中心最大越界 8.08 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 224,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 2.7 m/s，车身中心最大越界 8.09 米，记录到 9 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 225,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 160°，期间最低速度 0.2 m/s，车身中心最大越界 7.64 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 226,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 12.0 m/s，车身中心最大越界 4.98 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 227,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 108°，期间最低速度 7.0 m/s，车身中心最大越界 8.07 米，记录到 7 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 228,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 1.7 m/s，车身中心最大越界 7.99 米，记录到 13 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 229,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 2.7 m/s，车身中心最大越界 8.10 米，记录到 7 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 230,
+    "car_id": "car-01",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 231,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 12.0 m/s，车身中心最大越界 4.48 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 232,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 233,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 234,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 12.0 m/s，车身中心最大越界 6.57 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 235,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 97°，期间最低速度 9.3 m/s，车身中心最大越界 8.04 米，记录到 8 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 236,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 112°，期间最低速度 12.0 m/s，车身中心最大越界 2.44 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 237,
+    "car_id": "car-04",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 12.0 m/s，车身中心最大越界 5.71 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 238,
+    "car_id": "car-02",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 101°，期间最低速度 10.1 m/s，车身中心最大越界 6.50 米，记录到 2 帧碰墙。扩展段相对可比通过中位数 慢 5.19 秒。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 239,
+    "car_id": "car-03",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 31.1 m/s，车身中心最大越界 0.41 米，记录到 0 帧碰墙。扩展段相对可比通过中位数 慢 2.70 秒。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 240,
+    "car_id": "car-10",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 67°，期间最低速度 5.8 m/s，车身中心最大越界 6.05 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 241,
+    "car_id": "car-04",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 242,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 12.0 m/s，车身中心最大越界 0.46 米，记录到 0 帧碰墙。扩展段相对可比通过中位数 慢 1.01 秒。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 243,
+    "car_id": "car-02",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 244,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 138°，期间最低速度 17.3 m/s，车身中心最大越界 8.04 米，记录到 8 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 245,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 160°，期间最低速度 5.3 m/s，车身中心最大越界 7.96 米，记录到 53 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 246,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 11.7 m/s，车身中心最大越界 8.11 米，记录到 4 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 247,
+    "car_id": "car-04",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "车辆持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。"
+  },
+  {
+    "incident_id": 248,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 9.0 m/s，车身中心最大越界 8.08 米，记录到 14 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 249,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 7.5 m/s，车身中心最大越界 8.10 米，记录到 33 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 250,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 251,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 168°，期间最低速度 4.0 m/s，车身中心最大越界 7.11 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 252,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 172°，期间最低速度 3.5 m/s，车身中心最大越界 8.10 米，记录到 24 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 253,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 254,
+    "car_id": "car-04",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 255,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 256,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 11.9 m/s，车身中心最大越界 8.10 米，记录到 4 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 257,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 258,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 9.2 m/s，车身中心最大越界 6.63 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 259,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 135°，期间最低速度 12.0 m/s，车身中心最大越界 8.10 米，记录到 7 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 260,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 110°，期间最低速度 7.1 m/s，车身中心最大越界 8.08 米，记录到 7 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 261,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 9.2 m/s，车身中心最大越界 7.99 米，记录到 4 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 262,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 135°，期间最低速度 1.3 m/s，车身中心最大越界 7.81 米，记录到 10 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 263,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 141°，期间最低速度 9.6 m/s，车身中心最大越界 8.10 米，记录到 15 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 264,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 1.2 m/s，车身中心最大越界 8.03 米，记录到 18 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 265,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 160°，期间最低速度 12.0 m/s，车身中心最大越界 6.98 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 266,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 1.7 m/s，车身中心最大越界 6.51 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 267,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 175°，期间最低速度 3.0 m/s，车身中心最大越界 8.08 米，记录到 4 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 268,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 1.0 m/s，车身中心最大越界 8.03 米，记录到 24 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 269,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.5 m/s，车身中心最大越界 7.02 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 270,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 0.6 m/s，车身中心最大越界 6.56 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 271,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 13.8 m/s，车身中心最大越界 0.03 米，记录到 0 帧碰墙。扩展段相对可比通过中位数 快 0.00 秒。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 272,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 0.4 m/s，车身中心最大越界 6.51 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 273,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 2.4 m/s，车身中心最大越界 7.38 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 274,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 11.2 m/s，车身中心最大越界 8.10 米，记录到 17 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 275,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 4.7 m/s，车身中心最大越界 8.03 米，记录到 10 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 276,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 176°，期间最低速度 1.7 m/s，车身中心最大越界 7.48 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 277,
+    "car_id": "car-04",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 278,
+    "car_id": "car-05",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 279,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 117°，期间最低速度 2.8 m/s，车身中心最大越界 6.52 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 280,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 128°，期间最低速度 0.2 m/s，车身中心最大越界 6.73 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 281,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 110°，期间最低速度 1.4 m/s，车身中心最大越界 7.17 米，记录到 4 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 282,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 12.0 m/s，车身中心最大越界 0.37 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 283,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 81°，期间最低速度 1.3 m/s，车身中心最大越界 6.48 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 284,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 102°，期间最低速度 0.6 m/s，车身中心最大越界 6.53 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 285,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 102°，期间最低速度 9.4 m/s，车身中心最大越界 8.14 米，记录到 13 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 286,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 10.1 m/s，车身中心最大越界 0.45 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 287,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 9.9 m/s，车身中心最大越界 7.93 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 288,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 175°，期间最低速度 7.2 m/s，车身中心最大越界 8.11 米，记录到 23 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 289,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 145°，期间最低速度 1.9 m/s，车身中心最大越界 7.82 米，记录到 7 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 290,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 101°，期间最低速度 5.8 m/s，车身中心最大越界 7.07 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 291,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 133°，期间最低速度 9.5 m/s，车身中心最大越界 7.99 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 292,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 293,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 123°，期间最低速度 12.0 m/s，车身中心最大越界 1.12 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 294,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 88°，期间最低速度 7.9 m/s，车身中心最大越界 7.69 米，记录到 9 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 295,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 82°，期间最低速度 13.9 m/s，车身中心最大越界 0.24 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 296,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 118°，期间最低速度 25.0 m/s，车身中心最大越界 0.02 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 297,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 174°，期间最低速度 11.6 m/s，车身中心最大越界 8.10 米，记录到 36 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 298,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 0.3 m/s，车身中心最大越界 8.04 米，记录到 18 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 299,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 0.7 m/s，车身中心最大越界 6.49 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 300,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 172°，期间最低速度 8.0 m/s，车身中心最大越界 7.98 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 301,
+    "car_id": "car-09",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 11.7 m/s，车身中心最大越界 8.06 米，记录到 19 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 302,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 168°，期间最低速度 0.7 m/s，车身中心最大越界 6.67 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 303,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 8.2 m/s，车身中心最大越界 8.10 米，记录到 25 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 304,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 8.2 m/s，车身中心最大越界 8.06 米，记录到 16 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 305,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 5.2 m/s，车身中心最大越界 6.47 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 306,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 3.1 m/s，车身中心最大越界 6.46 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 307,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 6.0 m/s，车身中心最大越界 6.50 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 308,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 145°，期间最低速度 2.5 m/s，车身中心最大越界 7.18 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 309,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 143°，期间最低速度 4.0 m/s，车身中心最大越界 7.29 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 310,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.1 m/s，车身中心最大越界 8.09 米，记录到 12 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 311,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 2.8 m/s，车身中心最大越界 8.14 米，记录到 7 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 312,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 5.1 m/s，车身中心最大越界 8.10 米，记录到 15 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 313,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "单车大角度打转并显著减速，出界期间几乎没有向前推进，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 314,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 0.8 m/s，车身中心最大越界 6.49 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 315,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 112°，期间最低速度 6.9 m/s，车身中心最大越界 6.61 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 316,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 95°，期间最低速度 3.0 m/s，车身中心最大越界 7.94 米，记录到 18 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 317,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.7 m/s，车身中心最大越界 7.94 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 318,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 0.2 m/s，车身中心最大越界 7.80 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 319,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 3.6 m/s，车身中心最大越界 6.50 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 320,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 1.2 m/s，车身中心最大越界 6.70 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 321,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 6.4 m/s，车身中心最大越界 8.06 米，记录到 26 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 322,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 11.7 m/s，车身中心最大越界 8.08 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 323,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 3.7 m/s，车身中心最大越界 8.03 米，记录到 28 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 324,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 10.0 m/s，车身中心最大越界 5.32 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 325,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 326,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 8.0 m/s，车身中心最大越界 1.36 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 327,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 12.0 m/s，车身中心最大越界 3.71 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 328,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 8.0 m/s，车身中心最大越界 8.09 米，记录到 11 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 329,
+    "car_id": "car-07",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 144°，期间最低速度 12.0 m/s，车身中心最大越界 0.58 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 330,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 84°，期间最低速度 9.9 m/s，车身中心最大越界 6.54 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 331,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 2.6 m/s，车身中心最大越界 8.00 米，记录到 8 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 332,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 333,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.9 m/s，车身中心最大越界 7.98 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 334,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 2.8 m/s，车身中心最大越界 7.90 米，记录到 10 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 335,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.8 m/s，车身中心最大越界 7.93 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 336,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 2.8 m/s，车身中心最大越界 7.90 米，记录到 11 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 337,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.7 m/s，车身中心最大越界 7.98 米，记录到 7 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 338,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 7.7 m/s，车身中心最大越界 6.49 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 339,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "单车大角度打转并显著减速，出界期间几乎没有向前推进，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 340,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 7.9 m/s，车身中心最大越界 8.12 米，记录到 22 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 341,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "单车大角度打转并显著减速，出界期间几乎没有向前推进，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 342,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 132°，期间最低速度 5.6 m/s，车身中心最大越界 8.10 米，记录到 14 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 343,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.9 m/s，车身中心最大越界 7.98 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 344,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 5.1 m/s，车身中心最大越界 8.10 米，记录到 12 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 345,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 0.3 m/s，车身中心最大越界 7.68 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 346,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 3.2 m/s，车身中心最大越界 6.99 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 347,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 109°，期间最低速度 6.3 m/s，车身中心最大越界 8.10 米，记录到 9 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 348,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 93°，期间最低速度 8.1 m/s，车身中心最大越界 7.89 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 349,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 124°，期间最低速度 0.3 m/s，车身中心最大越界 6.58 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 350,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 1.8 m/s，车身中心最大越界 8.03 米，记录到 9 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 351,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "单车大角度打转并显著减速，出界期间几乎没有向前推进，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 352,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 2.8 m/s，车身中心最大越界 7.78 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 353,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 1.2 m/s，车身中心最大越界 8.01 米，记录到 9 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 354,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.9 m/s，车身中心最大越界 8.10 米，记录到 12 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 355,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 0.5 m/s，车身中心最大越界 7.59 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 356,
+    "car_id": "car-10",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 61°，期间最低速度 5.9 m/s，车身中心最大越界 7.24 米，记录到 0 帧碰墙。扩展段相对可比通过中位数 慢 4.79 秒。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 357,
+    "car_id": "car-11",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "一次接触前后出现持续偏航，通过扩展区间慢于所有干净对照，未见位置收益。接触责任另案处理。"
+  },
+  {
+    "incident_id": 358,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 110°，期间最低速度 2.1 m/s，车身中心最大越界 7.79 米，记录到 7 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 359,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 90°，期间最低速度 2.8 m/s，车身中心最大越界 7.28 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 360,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 78°，期间最低速度 0.9 m/s，车身中心最大越界 6.47 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 361,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 98°，期间最低速度 0.4 m/s，车身中心最大越界 6.48 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 362,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 172°，期间最低速度 2.3 m/s，车身中心最大越界 6.47 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 363,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 172°，期间最低速度 3.0 m/s，车身中心最大越界 6.48 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 364,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 85°，期间最低速度 3.4 m/s，车身中心最大越界 7.95 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 365,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.8 m/s，车身中心最大越界 8.08 米，记录到 37 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 366,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 176°，期间最低速度 10.7 m/s，车身中心最大越界 7.41 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 367,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 3.0 m/s，车身中心最大越界 8.06 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 368,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 0.9 m/s，车身中心最大越界 7.81 米，记录到 9 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 369,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 93°，期间最低速度 6.8 m/s，车身中心最大越界 8.09 米，记录到 9 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 370,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.8 m/s，车身中心最大越界 8.01 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 371,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 5.1 m/s，车身中心最大越界 8.10 米，记录到 11 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 372,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 0.4 m/s，车身中心最大越界 7.70 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 373,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 166°，期间最低速度 2.6 m/s，车身中心最大越界 7.89 米，记录到 16 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 374,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 0.2 m/s，车身中心最大越界 7.74 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 375,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界伴随明显偏航、碰墙或减速，通过区间慢于干净对照，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 376,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 87°，期间最低速度 7.6 m/s，车身中心最大越界 7.77 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 377,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 93°，期间最低速度 5.6 m/s，车身中心最大越界 7.94 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 378,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 5.8 m/s，车身中心最大越界 8.13 米，记录到 55 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 379,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 0.6 m/s，车身中心最大越界 6.47 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 380,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 97°，期间最低速度 7.6 m/s，车身中心最大越界 7.86 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 381,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 0.4 m/s，车身中心最大越界 7.94 米，记录到 9 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 382,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 6.7 m/s，车身中心最大越界 8.07 米，记录到 34 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 383,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 7.1 m/s，车身中心最大越界 8.13 米，记录到 14 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 384,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.4 m/s，车身中心最大越界 8.03 米，记录到 11 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 385,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 9.9 m/s，车身中心最大越界 2.16 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 386,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 7.3 m/s，车身中心最大越界 8.14 米，记录到 23 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 387,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.8 m/s，车身中心最大越界 7.94 米，记录到 10 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 388,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 5.6 m/s，车身中心最大越界 6.47 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 389,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 8.1 m/s，车身中心最大越界 8.10 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 390,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 2.9 m/s，车身中心最大越界 8.01 米，记录到 8 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 391,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.7 m/s，车身中心最大越界 7.97 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 392,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 2.8 m/s，车身中心最大越界 7.89 米，记录到 10 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 393,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.8 m/s，车身中心最大越界 7.99 米，记录到 7 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 394,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 2.7 m/s，车身中心最大越界 8.14 米，记录到 7 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 395,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 137°，期间最低速度 0.5 m/s，车身中心最大越界 6.82 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 396,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 137°，期间最低速度 10.0 m/s，车身中心最大越界 7.74 米，记录到 8 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 397,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 5.8 m/s，车身中心最大越界 8.13 米，记录到 39 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 398,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 5.2 m/s，车身中心最大越界 8.12 米，记录到 9 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 399,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 5.3 m/s，车身中心最大越界 8.11 米，记录到 21 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 400,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.9 m/s，车身中心最大越界 7.94 米，记录到 10 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 401,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 3.0 m/s，车身中心最大越界 8.00 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 402,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 3.2 m/s，车身中心最大越界 8.10 米，记录到 4 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 403,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 1.7 m/s，车身中心最大越界 7.95 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 404,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 3.2 m/s，车身中心最大越界 8.10 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 405,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.9 m/s，车身中心最大越界 7.97 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 406,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 2.9 m/s，车身中心最大越界 8.10 米，记录到 4 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 407,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.9 m/s，车身中心最大越界 7.93 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 408,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 176°，期间最低速度 2.9 m/s，车身中心最大越界 8.10 米，记录到 8 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 409,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.8 m/s，车身中心最大越界 8.00 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 410,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 5.2 m/s，车身中心最大越界 8.10 米，记录到 13 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 411,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.8 m/s，车身中心最大越界 7.96 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 412,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 2.6 m/s，车身中心最大越界 7.90 米，记录到 9 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 413,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.9 m/s，车身中心最大越界 7.99 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 414,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 2.9 m/s，车身中心最大越界 7.93 米，记录到 10 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 415,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.8 m/s，车身中心最大越界 7.99 米，记录到 7 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 416,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 2.6 m/s，车身中心最大越界 8.10 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 417,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.7 m/s，车身中心最大越界 7.94 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 418,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.7 m/s，车身中心最大越界 8.09 米，记录到 4 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 419,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.8 m/s，车身中心最大越界 7.94 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 420,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 176°，期间最低速度 4.9 m/s，车身中心最大越界 8.10 米，记录到 9 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 421,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 0.4 m/s，车身中心最大越界 7.81 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 422,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 1.6 m/s，车身中心最大越界 7.77 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 423,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 89°，期间最低速度 7.7 m/s，车身中心最大越界 7.88 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 424,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 112°，期间最低速度 2.6 m/s，车身中心最大越界 7.35 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 425,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 142°，期间最低速度 3.0 m/s，车身中心最大越界 6.51 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 426,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 136°，期间最低速度 4.6 m/s，车身中心最大越界 8.18 米，记录到 12 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 427,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 8.3 m/s，车身中心最大越界 8.18 米，记录到 38 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 428,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 176°，期间最低速度 2.6 m/s，车身中心最大越界 7.87 米，记录到 10 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 429,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 0.2 m/s，车身中心最大越界 7.55 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 430,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 1.7 m/s，车身中心最大越界 8.02 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 431,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 7.3 m/s，车身中心最大越界 6.48 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 432,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "单车大角度打转并显著减速，出界期间几乎没有向前推进，附近没有可影响位置的车辆。"
+  },
+  {
+    "incident_id": 433,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 2.7 m/s，车身中心最大越界 7.86 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 434,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 91°，期间最低速度 7.4 m/s，车身中心最大越界 7.97 米，记录到 13 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 435,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 5.0 m/s，车身中心最大越界 8.13 米，记录到 43 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 436,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 2.8 m/s，车身中心最大越界 7.94 米，记录到 11 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 437,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 0.4 m/s，车身中心最大越界 7.62 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 438,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 2.5 m/s，车身中心最大越界 7.80 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 439,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 91°，期间最低速度 6.3 m/s，车身中心最大越界 7.73 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 440,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 91°，期间最低速度 9.1 m/s，车身中心最大越界 4.94 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 441,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 106°，期间最低速度 6.9 m/s，车身中心最大越界 8.07 米，记录到 13 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 442,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 94°，期间最低速度 7.7 m/s，车身中心最大越界 7.38 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 443,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 98°，期间最低速度 6.1 m/s，车身中心最大越界 7.77 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 444,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 101°，期间最低速度 0.6 m/s，车身中心最大越界 6.49 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 445,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 101°，期间最低速度 7.2 m/s，车身中心最大越界 6.48 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 446,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 89°，期间最低速度 6.4 m/s，车身中心最大越界 8.03 米，记录到 4 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 447,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 91°，期间最低速度 6.1 m/s，车身中心最大越界 6.47 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 448,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 132°，期间最低速度 2.6 m/s，车身中心最大越界 6.76 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 449,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 84°，期间最低速度 8.2 m/s，车身中心最大越界 8.10 米，记录到 10 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 450,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 0.2 m/s，车身中心最大越界 7.86 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 451,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 1.7 m/s，车身中心最大越界 7.31 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 452,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 70°，期间最低速度 11.5 m/s，车身中心最大越界 0.06 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 453,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 95°，期间最低速度 1.9 m/s，车身中心最大越界 6.51 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 454,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 95°，期间最低速度 0.3 m/s，车身中心最大越界 6.56 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 455,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 92°，期间最低速度 15.4 m/s，车身中心最大越界 0.36 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 456,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 108°，期间最低速度 9.9 m/s，车身中心最大越界 7.94 米，记录到 4 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 457,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 0.3 m/s，车身中心最大越界 7.86 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 458,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 118°，期间最低速度 5.7 m/s，车身中心最大越界 6.49 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 459,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 84°，期间最低速度 10.5 m/s，车身中心最大越界 0.57 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 460,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 104°，期间最低速度 8.4 m/s，车身中心最大越界 7.97 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 461,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 104°，期间最低速度 6.1 m/s，车身中心最大越界 8.10 米，记录到 10 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 462,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 100°，期间最低速度 6.6 m/s，车身中心最大越界 7.36 米，记录到 9 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 463,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 122°，期间最低速度 3.0 m/s，车身中心最大越界 6.94 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 464,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 122°，期间最低速度 10.6 m/s，车身中心最大越界 0.18 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 465,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 89°，期间最低速度 5.8 m/s，车身中心最大越界 7.96 米，记录到 38 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 466,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 101°，期间最低速度 6.1 m/s，车身中心最大越界 7.74 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 467,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 67°，期间最低速度 7.0 m/s，车身中心最大越界 2.62 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 468,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 84°，期间最低速度 3.4 m/s，车身中心最大越界 7.95 米，记录到 10 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 469,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 166°，期间最低速度 4.0 m/s，车身中心最大越界 6.56 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 470,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 152°，期间最低速度 7.3 m/s，车身中心最大越界 8.09 米，记录到 10 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 471,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 91°，期间最低速度 4.2 m/s，车身中心最大越界 7.95 米，记录到 20 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 472,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 91°，期间最低速度 5.6 m/s，车身中心最大越界 7.96 米，记录到 39 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 473,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 91°，期间最低速度 6.4 m/s，车身中心最大越界 7.97 米，记录到 27 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 474,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 91°，期间最低速度 5.9 m/s，车身中心最大越界 6.99 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 475,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 118°，期间最低速度 2.3 m/s，车身中心最大越界 7.21 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 476,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 99°，期间最低速度 6.5 m/s，车身中心最大越界 8.17 米，记录到 36 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 477,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 87°，期间最低速度 6.5 m/s，车身中心最大越界 6.52 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 478,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 98°，期间最低速度 5.8 m/s，车身中心最大越界 6.96 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 479,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 98°，期间最低速度 5.5 m/s，车身中心最大越界 7.96 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 480,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 93°，期间最低速度 3.2 m/s，车身中心最大越界 6.65 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 481,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 92°，期间最低速度 2.3 m/s，车身中心最大越界 6.48 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 482,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 106°，期间最低速度 2.6 m/s，车身中心最大越界 6.54 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 483,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 148°，期间最低速度 0.4 m/s，车身中心最大越界 7.84 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 484,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 74°，期间最低速度 8.8 m/s，车身中心最大越界 1.77 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 485,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 84°，期间最低速度 6.6 m/s，车身中心最大越界 7.06 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 486,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 102°，期间最低速度 2.2 m/s，车身中心最大越界 7.33 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 487,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 88°，期间最低速度 3.0 m/s，车身中心最大越界 8.10 米，记录到 5 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 488,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 89°，期间最低速度 5.2 m/s，车身中心最大越界 8.10 米，记录到 12 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 489,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 77°，期间最低速度 7.8 m/s，车身中心最大越界 1.56 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 490,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 93°，期间最低速度 5.4 m/s，车身中心最大越界 7.96 米，记录到 11 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 491,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 93°，期间最低速度 5.5 m/s，车身中心最大越界 6.64 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 492,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 163°，期间最低速度 0.2 m/s，车身中心最大越界 6.56 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 493,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 102°，期间最低速度 1.6 m/s，车身中心最大越界 6.94 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 494,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 94°，期间最低速度 0.4 m/s，车身中心最大越界 6.52 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 495,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 92°，期间最低速度 5.6 m/s，车身中心最大越界 7.96 米，记录到 16 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 496,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 67°，期间最低速度 7.6 m/s，车身中心最大越界 2.16 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 497,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 86°，期间最低速度 7.1 m/s，车身中心最大越界 7.97 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 498,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 86°，期间最低速度 8.3 m/s，车身中心最大越界 2.62 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 499,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 85°，期间最低速度 4.7 m/s，车身中心最大越界 7.96 米，记录到 8 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 500,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 85°，期间最低速度 3.9 m/s，车身中心最大越界 7.96 米，记录到 19 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 501,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 84°，期间最低速度 6.1 m/s，车身中心最大越界 2.21 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 502,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 92°，期间最低速度 5.2 m/s，车身中心最大越界 7.95 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 503,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 92°，期间最低速度 6.4 m/s，车身中心最大越界 6.57 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 504,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 0.4 m/s，车身中心最大越界 7.99 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 505,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 10.2 m/s，车身中心最大越界 0.87 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 506,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 4.0 m/s，车身中心最大越界 8.07 米，记录到 12 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 507,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 2.7 m/s，车身中心最大越界 6.88 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 508,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.9 m/s，车身中心最大越界 8.09 米，记录到 35 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 509,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 4.0 m/s，车身中心最大越界 7.95 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 510,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 178°，期间最低速度 6.8 m/s，车身中心最大越界 2.41 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 511,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 6.7 m/s，车身中心最大越界 4.57 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 512,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 5.6 m/s，车身中心最大越界 5.16 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 513,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 5.4 m/s，车身中心最大越界 3.19 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 514,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 177°，期间最低速度 5.1 m/s，车身中心最大越界 7.40 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 515,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 2.4 m/s，车身中心最大越界 6.82 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 516,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 6.3 m/s，车身中心最大越界 8.01 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 517,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 7.6 m/s，车身中心最大越界 7.64 米，记录到 12 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 518,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 7.4 m/s，车身中心最大越界 7.97 米，记录到 32 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 519,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 6.9 m/s，车身中心最大越界 7.77 米，记录到 7 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 520,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 3.5 m/s，车身中心最大越界 6.49 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 521,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 1.5 m/s，车身中心最大越界 6.56 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 522,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 3.6 m/s，车身中心最大越界 6.49 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 523,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 145°，期间最低速度 1.7 m/s，车身中心最大越界 7.73 米，记录到 4 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 524,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 94°，期间最低速度 5.9 m/s，车身中心最大越界 7.97 米，记录到 28 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 525,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 72°，期间最低速度 7.3 m/s，车身中心最大越界 2.31 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 526,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 85°，期间最低速度 6.0 m/s，车身中心最大越界 7.79 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 527,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 87°，期间最低速度 6.8 m/s，车身中心最大越界 8.10 米，记录到 11 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 528,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 78°，期间最低速度 8.2 m/s，车身中心最大越界 1.47 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 529,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 87°，期间最低速度 6.5 m/s，车身中心最大越界 7.78 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 530,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 91°，期间最低速度 6.0 m/s，车身中心最大越界 8.08 米，记录到 10 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 531,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 105°，期间最低速度 4.9 m/s，车身中心最大越界 6.48 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 532,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 90°，期间最低速度 5.6 m/s，车身中心最大越界 6.47 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 533,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 93°，期间最低速度 4.6 m/s，车身中心最大越界 6.58 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 534,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 10.4 m/s，车身中心最大越界 0.51 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 535,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 9.2 m/s，车身中心最大越界 7.89 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 536,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 4.5 m/s，车身中心最大越界 7.94 米，记录到 44 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 537,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 5.6 m/s，车身中心最大越界 7.87 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 538,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 6.7 m/s，车身中心最大越界 4.71 米，记录到 0 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 539,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 179°，期间最低速度 2.4 m/s，车身中心最大越界 8.02 米，记录到 7 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 540,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 6.4 m/s，车身中心最大越界 6.50 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 541,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 7.1 m/s，车身中心最大越界 7.96 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 542,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 4.8 m/s，车身中心最大越界 7.94 米，记录到 39 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 543,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 3.5 m/s，车身中心最大越界 7.95 米，记录到 42 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 544,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 3.1 m/s，车身中心最大越界 8.10 米，记录到 56 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 545,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 7.6 m/s，车身中心最大越界 7.86 米，记录到 3 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 546,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 7.1 m/s，车身中心最大越界 7.97 米，记录到 39 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 547,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 6.3 m/s，车身中心最大越界 6.50 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 548,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 180°，期间最低速度 1.2 m/s，车身中心最大越界 7.87 米，记录到 14 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 549,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 91°，期间最低速度 5.1 m/s，车身中心最大越界 6.52 米，记录到 2 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 550,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 110°，期间最低速度 0.3 m/s，车身中心最大越界 6.70 米，记录到 1 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 551,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "出界前后最大偏航 88°，期间最低速度 6.4 m/s，车身中心最大越界 7.96 米，记录到 6 帧碰墙。判定为失控或其后续恢复，未查到出界带来的持续时间或位置收益。"
+  },
+  {
+    "incident_id": 552,
+    "car_id": "car-06",
+    "finding": "loss_of_control_no_advantage",
+    "reason": "Grok 最后一段车头偏离赛道方向约 83°，直至比赛时限只推进约 30 米。其他赛车已完成比赛。"
+  }
+]
